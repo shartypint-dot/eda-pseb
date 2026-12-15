@@ -1,0 +1,785 @@
+survived,pclass,sex,age,sibsp,parch,fare,embarked,class,who,adult_male,embark_town,alive,alone,fare_original,age_group,family_size,survived_label
+0,3,Male,22.0,1,0,7.25,S,Third,man,True,Southampton,no,False,7.25,Young adult (19-35),2,No
+1,1,Female,38.0,1,0,71.2833,C,First,woman,False,Cherbourg,yes,False,71.2833,Adult (36-60),2,Yes
+1,3,Female,26.0,0,0,7.925,S,Third,woman,False,Southampton,yes,True,7.925,Young adult (19-35),1,Yes
+1,1,Female,35.0,1,0,53.1,S,First,woman,False,Southampton,yes,False,53.1,Young adult (19-35),2,Yes
+0,3,Male,35.0,0,0,8.05,S,Third,man,True,Southampton,no,True,8.05,Young adult (19-35),1,No
+0,3,Male,25.0,0,0,8.4583,Q,Third,man,True,Queenstown,no,True,8.4583,Young adult (19-35),1,No
+0,1,Male,54.0,0,0,51.8625,S,First,man,True,Southampton,no,True,51.8625,Adult (36-60),1,No
+0,3,Male,2.0,3,1,21.075,S,Third,child,False,Southampton,no,False,21.075,Child (0-12),5,No
+1,3,Female,27.0,0,2,11.1333,S,Third,woman,False,Southampton,yes,False,11.1333,Young adult (19-35),3,Yes
+1,2,Female,14.0,1,0,30.0708,C,Second,child,False,Cherbourg,yes,False,30.0708,Teen (13-18),2,Yes
+1,3,Female,4.0,1,1,16.7,S,Third,child,False,Southampton,yes,False,16.7,Child (0-12),3,Yes
+1,1,Female,58.0,0,0,26.55,S,First,woman,False,Southampton,yes,True,26.55,Adult (36-60),1,Yes
+0,3,Male,20.0,0,0,8.05,S,Third,man,True,Southampton,no,True,8.05,Young adult (19-35),1,No
+0,3,Male,39.0,1,5,31.275,S,Third,man,True,Southampton,no,False,31.275,Adult (36-60),7,No
+0,3,Female,14.0,0,0,7.8542,S,Third,child,False,Southampton,no,True,7.8542,Teen (13-18),1,No
+1,2,Female,55.0,0,0,16.0,S,Second,woman,False,Southampton,yes,True,16.0,Adult (36-60),1,Yes
+0,3,Male,2.0,4,1,29.125,Q,Third,child,False,Queenstown,no,False,29.125,Child (0-12),6,No
+1,2,Male,30.5,0,0,13.0,S,Second,man,True,Southampton,yes,True,13.0,Young adult (19-35),1,Yes
+0,3,Female,31.0,1,0,18.0,S,Third,woman,False,Southampton,no,False,18.0,Young adult (19-35),2,No
+1,3,Female,22.0,0,0,7.225,C,Third,woman,False,Cherbourg,yes,True,7.225,Young adult (19-35),1,Yes
+0,2,Male,35.0,0,0,26.0,S,Second,man,True,Southampton,no,True,26.0,Young adult (19-35),1,No
+1,2,Male,34.0,0,0,13.0,S,Second,man,True,Southampton,yes,True,13.0,Young adult (19-35),1,Yes
+1,3,Female,15.0,0,0,8.0292,Q,Third,child,False,Queenstown,yes,True,8.0292,Teen (13-18),1,Yes
+1,1,Male,28.0,0,0,35.5,S,First,man,True,Southampton,yes,True,35.5,Young adult (19-35),1,Yes
+0,3,Female,8.0,3,1,21.075,S,Third,child,False,Southampton,no,False,21.075,Child (0-12),5,No
+1,3,Female,38.0,1,5,31.3875,S,Third,woman,False,Southampton,yes,False,31.3875,Adult (36-60),7,Yes
+0,3,Male,25.0,0,0,7.225,C,Third,man,True,Cherbourg,no,True,7.225,Young adult (19-35),1,No
+0,1,Male,19.0,3,2,74.776625,S,First,man,True,Southampton,no,False,263.0,Young adult (19-35),6,No
+1,3,Female,22.0,0,0,7.8792,Q,Third,woman,False,Queenstown,yes,True,7.8792,Young adult (19-35),1,Yes
+0,3,Male,25.0,0,0,7.8958,S,Third,man,True,Southampton,no,True,7.8958,Young adult (19-35),1,No
+0,1,Male,40.0,0,0,27.7208,C,First,man,True,Cherbourg,no,True,27.7208,Adult (36-60),1,No
+1,1,Female,35.0,1,0,74.776625,C,First,woman,False,Cherbourg,yes,False,146.5208,Young adult (19-35),2,Yes
+1,3,Female,22.0,0,0,7.75,Q,Third,woman,False,Queenstown,yes,True,7.75,Young adult (19-35),1,Yes
+0,2,Male,62.0,0,0,10.5,S,Second,man,True,Southampton,no,True,10.5,Senior (60+),1,No
+0,1,Male,28.0,1,0,74.776625,C,First,man,True,Cherbourg,no,False,82.1708,Young adult (19-35),2,No
+0,1,Male,42.0,1,0,52.0,S,First,man,True,Southampton,no,False,52.0,Adult (36-60),2,No
+1,3,Male,25.0,0,0,7.2292,C,Third,man,True,Cherbourg,yes,True,7.2292,Young adult (19-35),1,Yes
+0,3,Male,21.0,0,0,8.05,S,Third,man,True,Southampton,no,True,8.05,Young adult (19-35),1,No
+0,3,Female,18.0,2,0,18.0,S,Third,woman,False,Southampton,no,False,18.0,Teen (13-18),3,No
+1,3,Female,14.0,1,0,11.2417,C,Third,child,False,Cherbourg,yes,False,11.2417,Teen (13-18),2,Yes
+0,3,Female,40.0,1,0,9.475,S,Third,woman,False,Southampton,no,False,9.475,Adult (36-60),2,No
+0,2,Female,27.0,1,0,21.0,S,Second,woman,False,Southampton,no,False,21.0,Young adult (19-35),2,No
+0,3,Male,25.0,0,0,7.8958,C,Third,man,True,Cherbourg,no,True,7.8958,Young adult (19-35),1,No
+1,2,Female,3.0,1,2,41.5792,C,Second,child,False,Cherbourg,yes,False,41.5792,Child (0-12),4,Yes
+1,3,Female,19.0,0,0,7.8792,Q,Third,woman,False,Queenstown,yes,True,7.8792,Young adult (19-35),1,Yes
+0,3,Male,25.0,0,0,8.05,S,Third,man,True,Southampton,no,True,8.05,Young adult (19-35),1,No
+0,3,Male,25.0,1,0,15.5,Q,Third,man,True,Queenstown,no,False,15.5,Young adult (19-35),2,No
+0,3,Male,25.0,2,0,21.6792,C,Third,man,True,Cherbourg,no,False,21.6792,Young adult (19-35),3,No
+0,3,Female,18.0,1,0,17.8,S,Third,woman,False,Southampton,no,False,17.8,Teen (13-18),2,No
+0,3,Male,7.0,4,1,39.6875,S,Third,child,False,Southampton,no,False,39.6875,Child (0-12),6,No
+0,3,Male,21.0,0,0,7.8,S,Third,man,True,Southampton,no,True,7.8,Young adult (19-35),1,No
+1,1,Female,49.0,1,0,74.776625,C,First,woman,False,Cherbourg,yes,False,76.7292,Adult (36-60),2,Yes
+1,2,Female,29.0,1,0,26.0,S,Second,woman,False,Southampton,yes,False,26.0,Young adult (19-35),2,Yes
+0,1,Male,62.0,0,1,61.9792,C,First,man,True,Cherbourg,no,False,61.9792,Senior (60+),2,No
+1,1,Male,40.0,0,0,35.5,S,First,man,True,Southampton,yes,True,35.5,Adult (36-60),1,Yes
+1,2,Female,21.0,0,0,10.5,S,Second,woman,False,Southampton,yes,True,10.5,Young adult (19-35),1,Yes
+0,3,Male,28.5,0,0,7.2292,C,Third,man,True,Cherbourg,no,True,7.2292,Young adult (19-35),1,No
+1,2,Female,5.0,1,2,27.75,S,Second,child,False,Southampton,yes,False,27.75,Child (0-12),4,Yes
+0,3,Male,11.0,5,2,46.9,S,Third,child,False,Southampton,no,False,46.9,Child (0-12),8,No
+0,3,Male,22.0,0,0,7.2292,C,Third,man,True,Cherbourg,no,True,7.2292,Young adult (19-35),1,No
+1,1,Female,38.0,0,0,74.776625,S,First,woman,False,Southampton,yes,True,80.0,Adult (36-60),1,Yes
+0,1,Male,45.0,1,0,74.776625,S,First,man,True,Southampton,no,False,83.475,Adult (36-60),2,No
+0,3,Male,4.0,3,2,27.9,S,Third,child,False,Southampton,no,False,27.9,Child (0-12),6,No
+0,1,Male,40.0,0,0,27.7208,C,First,man,True,Cherbourg,no,True,27.7208,Adult (36-60),1,No
+1,3,Male,25.0,1,1,15.2458,C,Third,man,True,Cherbourg,yes,False,15.2458,Young adult (19-35),3,Yes
+1,2,Female,29.0,0,0,10.5,S,Second,woman,False,Southampton,yes,True,10.5,Young adult (19-35),1,Yes
+0,3,Male,19.0,0,0,8.1583,S,Third,man,True,Southampton,no,True,8.1583,Young adult (19-35),1,No
+1,3,Female,17.0,4,2,7.925,S,Third,woman,False,Southampton,yes,False,7.925,Teen (13-18),7,Yes
+0,3,Male,26.0,2,0,8.6625,S,Third,man,True,Southampton,no,False,8.6625,Young adult (19-35),3,No
+0,2,Male,32.0,0,0,10.5,S,Second,man,True,Southampton,no,True,10.5,Young adult (19-35),1,No
+0,3,Female,16.0,5,2,46.9,S,Third,woman,False,Southampton,no,False,46.9,Teen (13-18),8,No
+0,2,Male,21.0,0,0,73.5,S,Second,man,True,Southampton,no,True,73.5,Young adult (19-35),1,No
+0,3,Male,26.0,1,0,14.4542,C,Third,man,True,Cherbourg,no,False,14.4542,Young adult (19-35),2,No
+1,3,Male,32.0,0,0,56.4958,S,Third,man,True,Southampton,yes,True,56.4958,Young adult (19-35),1,Yes
+0,3,Male,25.0,0,0,7.65,S,Third,man,True,Southampton,no,True,7.65,Young adult (19-35),1,No
+1,2,Male,0.83,0,2,29.0,S,Second,child,False,Southampton,yes,False,29.0,Child (0-12),3,Yes
+1,3,Female,30.0,0,0,12.475,S,Third,woman,False,Southampton,yes,True,12.475,Young adult (19-35),1,Yes
+0,3,Male,22.0,0,0,9.0,S,Third,man,True,Southampton,no,True,9.0,Young adult (19-35),1,No
+1,3,Male,29.0,0,0,9.5,S,Third,man,True,Southampton,yes,True,9.5,Young adult (19-35),1,Yes
+1,3,Female,22.0,0,0,7.7875,Q,Third,woman,False,Queenstown,yes,True,7.7875,Young adult (19-35),1,Yes
+0,1,Male,28.0,0,0,47.1,S,First,man,True,Southampton,no,True,47.1,Young adult (19-35),1,No
+1,2,Female,17.0,0,0,10.5,S,Second,woman,False,Southampton,yes,True,10.5,Teen (13-18),1,Yes
+1,3,Female,33.0,3,0,15.85,S,Third,woman,False,Southampton,yes,False,15.85,Young adult (19-35),4,Yes
+0,3,Male,16.0,1,3,34.375,S,Third,man,True,Southampton,no,False,34.375,Teen (13-18),5,No
+1,1,Female,23.0,3,2,74.776625,S,First,woman,False,Southampton,yes,False,263.0,Young adult (19-35),6,Yes
+0,3,Male,24.0,0,0,8.05,S,Third,man,True,Southampton,no,True,8.05,Young adult (19-35),1,No
+0,3,Male,29.0,0,0,8.05,S,Third,man,True,Southampton,no,True,8.05,Young adult (19-35),1,No
+0,3,Male,20.0,0,0,7.8542,S,Third,man,True,Southampton,no,True,7.8542,Young adult (19-35),1,No
+0,1,Male,46.0,1,0,61.175,S,First,man,True,Southampton,no,False,61.175,Adult (36-60),2,No
+0,3,Male,26.0,1,2,20.575,S,Third,man,True,Southampton,no,False,20.575,Young adult (19-35),4,No
+0,3,Male,59.0,0,0,7.25,S,Third,man,True,Southampton,no,True,7.25,Adult (36-60),1,No
+0,1,Male,62.0,0,0,34.6542,C,First,man,True,Cherbourg,no,True,34.6542,Senior (60+),1,No
+1,1,Male,23.0,0,1,63.3583,C,First,man,True,Cherbourg,yes,False,63.3583,Young adult (19-35),2,Yes
+1,2,Female,34.0,0,1,23.0,S,Second,woman,False,Southampton,yes,False,23.0,Young adult (19-35),2,Yes
+0,2,Male,34.0,1,0,26.0,S,Second,man,True,Southampton,no,False,26.0,Young adult (19-35),2,No
+0,3,Female,28.0,0,0,7.8958,S,Third,woman,False,Southampton,no,True,7.8958,Young adult (19-35),1,No
+0,1,Male,21.0,0,1,74.776625,S,First,man,True,Southampton,no,False,77.2875,Young adult (19-35),2,No
+0,3,Male,33.0,0,0,8.6542,S,Third,man,True,Southampton,no,True,8.6542,Young adult (19-35),1,No
+0,3,Male,37.0,2,0,7.925,S,Third,man,True,Southampton,no,False,7.925,Adult (36-60),3,No
+0,3,Male,28.0,0,0,7.8958,S,Third,man,True,Southampton,no,True,7.8958,Young adult (19-35),1,No
+1,3,Female,21.0,0,0,7.65,S,Third,woman,False,Southampton,yes,True,7.65,Young adult (19-35),1,Yes
+1,3,Male,25.0,0,0,7.775,S,Third,man,True,Southampton,yes,True,7.775,Young adult (19-35),1,Yes
+0,3,Male,38.0,0,0,7.8958,S,Third,man,True,Southampton,no,True,7.8958,Adult (36-60),1,No
+1,3,Female,22.0,1,0,24.15,Q,Third,woman,False,Queenstown,yes,False,24.15,Young adult (19-35),2,Yes
+0,1,Male,47.0,0,0,52.0,S,First,man,True,Southampton,no,True,52.0,Adult (36-60),1,No
+0,3,Female,14.5,1,0,14.4542,C,Third,child,False,Cherbourg,no,False,14.4542,Teen (13-18),2,No
+0,3,Male,22.0,0,0,8.05,S,Third,man,True,Southampton,no,True,8.05,Young adult (19-35),1,No
+0,3,Female,20.0,1,0,9.825,S,Third,woman,False,Southampton,no,False,9.825,Young adult (19-35),2,No
+0,3,Female,17.0,0,0,14.4583,C,Third,woman,False,Cherbourg,no,True,14.4583,Teen (13-18),1,No
+0,3,Male,21.0,0,0,7.925,S,Third,man,True,Southampton,no,True,7.925,Young adult (19-35),1,No
+0,3,Male,62.0,0,0,7.75,Q,Third,man,True,Queenstown,no,True,7.75,Senior (60+),1,No
+0,2,Male,29.0,1,0,21.0,S,Second,man,True,Southampton,no,False,21.0,Young adult (19-35),2,No
+0,1,Male,24.0,0,1,74.776625,C,First,man,True,Cherbourg,no,False,247.5208,Young adult (19-35),2,No
+0,3,Female,2.0,4,2,31.275,S,Third,child,False,Southampton,no,False,31.275,Child (0-12),7,No
+0,2,Male,21.0,2,0,73.5,S,Second,man,True,Southampton,no,False,73.5,Young adult (19-35),3,No
+0,2,Male,32.5,1,0,30.0708,C,Second,man,True,Cherbourg,no,False,30.0708,Young adult (19-35),2,No
+1,2,Female,32.5,0,0,13.0,S,Second,woman,False,Southampton,yes,True,13.0,Young adult (19-35),1,Yes
+0,1,Male,54.0,0,1,74.776625,S,First,man,True,Southampton,no,False,77.2875,Adult (36-60),2,No
+1,3,Male,12.0,1,0,11.2417,C,Third,child,False,Cherbourg,yes,False,11.2417,Child (0-12),2,Yes
+0,3,Male,25.0,0,0,7.75,Q,Third,man,True,Queenstown,no,True,7.75,Young adult (19-35),1,No
+1,3,Male,24.0,0,0,7.1417,S,Third,man,True,Southampton,yes,True,7.1417,Young adult (19-35),1,Yes
+1,3,Female,22.0,1,1,22.3583,C,Third,woman,False,Cherbourg,yes,False,22.3583,Young adult (19-35),3,Yes
+0,3,Male,45.0,0,0,6.975,S,Third,man,True,Southampton,no,True,6.975,Adult (36-60),1,No
+0,3,Male,33.0,0,0,7.8958,C,Third,man,True,Cherbourg,no,True,7.8958,Young adult (19-35),1,No
+0,3,Male,20.0,0,0,7.05,S,Third,man,True,Southampton,no,True,7.05,Young adult (19-35),1,No
+0,3,Female,47.0,1,0,14.5,S,Third,woman,False,Southampton,no,False,14.5,Adult (36-60),2,No
+0,2,Male,25.0,0,0,13.0,S,Second,man,True,Southampton,no,True,13.0,Young adult (19-35),1,No
+0,2,Male,23.0,0,0,15.0458,C,Second,man,True,Cherbourg,no,True,15.0458,Young adult (19-35),1,No
+1,1,Female,19.0,0,2,26.2833,S,First,woman,False,Southampton,yes,False,26.2833,Young adult (19-35),3,Yes
+0,1,Male,37.0,1,0,53.1,S,First,man,True,Southampton,no,False,53.1,Adult (36-60),2,No
+0,3,Male,16.0,0,0,9.2167,S,Third,man,True,Southampton,no,True,9.2167,Teen (13-18),1,No
+0,1,Male,24.0,0,0,74.776625,C,First,man,True,Cherbourg,no,True,79.2,Young adult (19-35),1,No
+0,3,Female,22.0,0,2,15.2458,C,Third,woman,False,Cherbourg,no,False,15.2458,Young adult (19-35),3,No
+1,3,Female,22.0,0,0,7.75,S,Third,woman,False,Southampton,yes,True,7.75,Young adult (19-35),1,Yes
+1,3,Female,24.0,1,0,15.85,S,Third,woman,False,Southampton,yes,False,15.85,Young adult (19-35),2,Yes
+0,3,Male,19.0,0,0,6.75,Q,Third,man,True,Queenstown,no,True,6.75,Young adult (19-35),1,No
+0,2,Male,18.0,0,0,11.5,S,Second,man,True,Southampton,no,True,11.5,Teen (13-18),1,No
+0,2,Male,19.0,1,1,36.75,S,Second,man,True,Southampton,no,False,36.75,Young adult (19-35),3,No
+1,3,Male,27.0,0,0,7.7958,S,Third,man,True,Southampton,yes,True,7.7958,Young adult (19-35),1,Yes
+0,3,Female,9.0,2,2,34.375,S,Third,child,False,Southampton,no,False,34.375,Child (0-12),5,No
+0,2,Male,36.5,0,2,26.0,S,Second,man,True,Southampton,no,False,26.0,Adult (36-60),3,No
+0,2,Male,42.0,0,0,13.0,S,Second,man,True,Southampton,no,True,13.0,Adult (36-60),1,No
+0,2,Male,51.0,0,0,12.525,S,Second,man,True,Southampton,no,True,12.525,Adult (36-60),1,No
+1,1,Female,22.0,1,0,66.6,S,First,woman,False,Southampton,yes,False,66.6,Young adult (19-35),2,Yes
+0,3,Male,55.5,0,0,8.05,S,Third,man,True,Southampton,no,True,8.05,Adult (36-60),1,No
+0,3,Male,40.5,0,2,14.5,S,Third,man,True,Southampton,no,False,14.5,Adult (36-60),3,No
+0,3,Male,25.0,0,0,7.3125,S,Third,man,True,Southampton,no,True,7.3125,Young adult (19-35),1,No
+0,1,Male,51.0,0,1,61.3792,C,First,man,True,Cherbourg,no,False,61.3792,Adult (36-60),2,No
+1,3,Female,16.0,0,0,7.7333,Q,Third,woman,False,Queenstown,yes,True,7.7333,Teen (13-18),1,Yes
+0,3,Male,30.0,0,0,8.05,S,Third,man,True,Southampton,no,True,8.05,Young adult (19-35),1,No
+0,3,Male,25.0,0,0,8.6625,S,Third,man,True,Southampton,no,True,8.6625,Young adult (19-35),1,No
+0,3,Male,25.0,8,2,69.55,S,Third,man,True,Southampton,no,False,69.55,Young adult (19-35),11,No
+0,3,Male,44.0,0,1,16.1,S,Third,man,True,Southampton,no,False,16.1,Adult (36-60),2,No
+1,2,Female,40.0,0,0,15.75,S,Second,woman,False,Southampton,yes,True,15.75,Adult (36-60),1,Yes
+0,3,Male,26.0,0,0,7.775,S,Third,man,True,Southampton,no,True,7.775,Young adult (19-35),1,No
+0,3,Male,17.0,0,0,8.6625,S,Third,man,True,Southampton,no,True,8.6625,Teen (13-18),1,No
+0,3,Male,1.0,4,1,39.6875,S,Third,child,False,Southampton,no,False,39.6875,Child (0-12),6,No
+1,3,Male,9.0,0,2,20.525,S,Third,child,False,Southampton,yes,False,20.525,Child (0-12),3,Yes
+1,1,Female,35.0,0,1,55.0,S,First,woman,False,Southampton,yes,False,55.0,Young adult (19-35),2,Yes
+0,3,Female,45.0,1,4,27.9,S,Third,woman,False,Southampton,no,False,27.9,Adult (36-60),6,No
+0,1,Male,40.0,0,0,25.925,S,First,man,True,Southampton,no,True,25.925,Adult (36-60),1,No
+0,3,Male,28.0,0,0,56.4958,S,Third,man,True,Southampton,no,True,56.4958,Young adult (19-35),1,No
+0,1,Male,61.0,0,0,33.5,S,First,man,True,Southampton,no,True,33.5,Senior (60+),1,No
+0,3,Male,4.0,4,1,29.125,Q,Third,child,False,Queenstown,no,False,29.125,Child (0-12),6,No
+1,3,Female,1.0,1,1,11.1333,S,Third,child,False,Southampton,yes,False,11.1333,Child (0-12),3,Yes
+0,1,Male,56.0,0,0,30.6958,C,First,man,True,Cherbourg,no,True,30.6958,Adult (36-60),1,No
+0,3,Male,18.0,1,1,7.8542,S,Third,man,True,Southampton,no,False,7.8542,Teen (13-18),3,No
+0,3,Male,25.0,3,1,25.4667,S,Third,man,True,Southampton,no,False,25.4667,Young adult (19-35),5,No
+0,1,Female,50.0,0,0,28.7125,C,First,woman,False,Cherbourg,no,True,28.7125,Adult (36-60),1,No
+0,2,Male,30.0,0,0,13.0,S,Second,man,True,Southampton,no,True,13.0,Young adult (19-35),1,No
+0,3,Male,36.0,0,0,8.05,S,Third,man,True,Southampton,no,True,8.05,Adult (36-60),1,No
+0,3,Female,22.0,8,2,69.55,S,Third,woman,False,Southampton,no,False,69.55,Young adult (19-35),11,No
+0,2,Male,30.5,0,0,15.05,C,Second,man,True,Cherbourg,no,True,15.05,Young adult (19-35),1,No
+0,3,Male,9.0,4,2,31.3875,S,Third,child,False,Southampton,no,False,31.3875,Child (0-12),7,No
+1,2,Male,1.0,2,1,39.0,S,Second,child,False,Southampton,yes,False,39.0,Child (0-12),4,Yes
+1,3,Female,4.0,0,2,22.025,S,Third,child,False,Southampton,yes,False,22.025,Child (0-12),3,Yes
+0,1,Male,40.0,0,0,50.0,S,First,man,True,Southampton,no,True,50.0,Adult (36-60),1,No
+1,3,Female,22.0,1,0,15.5,Q,Third,woman,False,Queenstown,yes,False,15.5,Young adult (19-35),2,Yes
+1,1,Male,45.0,0,0,26.55,S,First,man,True,Southampton,yes,True,26.55,Adult (36-60),1,Yes
+0,3,Male,40.0,1,1,15.5,Q,Third,man,True,Queenstown,no,False,15.5,Adult (36-60),3,No
+0,3,Male,36.0,0,0,7.8958,S,Third,man,True,Southampton,no,True,7.8958,Adult (36-60),1,No
+1,2,Female,32.0,0,0,13.0,S,Second,woman,False,Southampton,yes,True,13.0,Young adult (19-35),1,Yes
+0,2,Male,19.0,0,0,13.0,S,Second,man,True,Southampton,no,True,13.0,Young adult (19-35),1,No
+1,3,Female,19.0,1,0,7.8542,S,Third,woman,False,Southampton,yes,False,7.8542,Young adult (19-35),2,Yes
+1,2,Male,3.0,1,1,26.0,S,Second,child,False,Southampton,yes,False,26.0,Child (0-12),3,Yes
+1,1,Female,44.0,0,0,27.7208,C,First,woman,False,Cherbourg,yes,True,27.7208,Adult (36-60),1,Yes
+1,1,Female,58.0,0,0,74.776625,C,First,woman,False,Cherbourg,yes,True,146.5208,Adult (36-60),1,Yes
+0,3,Male,42.0,0,1,8.4042,S,Third,man,True,Southampton,no,False,8.4042,Adult (36-60),2,No
+0,2,Female,24.0,0,0,13.0,S,Second,woman,False,Southampton,no,True,13.0,Young adult (19-35),1,No
+0,3,Male,28.0,0,0,9.5,S,Third,man,True,Southampton,no,True,9.5,Young adult (19-35),1,No
+0,3,Male,34.0,0,0,6.4958,S,Third,man,True,Southampton,no,True,6.4958,Young adult (19-35),1,No
+0,3,Male,45.5,0,0,7.225,C,Third,man,True,Cherbourg,no,True,7.225,Adult (36-60),1,No
+1,3,Male,18.0,0,0,8.05,S,Third,man,True,Southampton,yes,True,8.05,Teen (13-18),1,Yes
+0,3,Female,2.0,0,1,10.4625,S,Third,child,False,Southampton,no,False,10.4625,Child (0-12),2,No
+0,3,Male,32.0,1,0,15.85,S,Third,man,True,Southampton,no,False,15.85,Young adult (19-35),2,No
+1,3,Male,26.0,0,0,18.7875,C,Third,man,True,Cherbourg,yes,True,18.7875,Young adult (19-35),1,Yes
+1,3,Female,16.0,0,0,7.75,Q,Third,woman,False,Queenstown,yes,True,7.75,Teen (13-18),1,Yes
+1,1,Male,40.0,0,0,31.0,C,First,man,True,Cherbourg,yes,True,31.0,Adult (36-60),1,Yes
+0,3,Male,24.0,0,0,7.05,S,Third,man,True,Southampton,no,True,7.05,Young adult (19-35),1,No
+1,2,Female,35.0,0,0,21.0,S,Second,woman,False,Southampton,yes,True,21.0,Young adult (19-35),1,Yes
+0,3,Male,22.0,0,0,7.25,S,Third,man,True,Southampton,no,True,7.25,Young adult (19-35),1,No
+0,3,Male,25.0,1,0,7.75,Q,Third,man,True,Queenstown,no,False,7.75,Young adult (19-35),2,No
+1,1,Female,31.0,1,0,74.776625,C,First,woman,False,Cherbourg,yes,False,113.275,Young adult (19-35),2,Yes
+1,3,Female,27.0,0,0,7.925,S,Third,woman,False,Southampton,yes,True,7.925,Young adult (19-35),1,Yes
+0,2,Male,42.0,1,0,27.0,S,Second,man,True,Southampton,no,False,27.0,Adult (36-60),2,No
+1,1,Female,32.0,0,0,74.776625,C,First,woman,False,Cherbourg,yes,True,76.2917,Young adult (19-35),1,Yes
+0,2,Male,30.0,0,0,10.5,S,Second,man,True,Southampton,no,True,10.5,Young adult (19-35),1,No
+1,3,Male,16.0,0,0,8.05,S,Third,man,True,Southampton,yes,True,8.05,Teen (13-18),1,Yes
+0,2,Male,27.0,0,0,13.0,S,Second,man,True,Southampton,no,True,13.0,Young adult (19-35),1,No
+0,3,Male,51.0,0,0,8.05,S,Third,man,True,Southampton,no,True,8.05,Adult (36-60),1,No
+1,1,Male,38.0,1,0,74.776625,S,First,man,True,Southampton,yes,False,90.0,Adult (36-60),2,Yes
+0,3,Male,22.0,0,0,9.35,S,Third,man,True,Southampton,no,True,9.35,Young adult (19-35),1,No
+1,2,Male,19.0,0,0,10.5,S,Second,man,True,Southampton,yes,True,10.5,Young adult (19-35),1,Yes
+0,3,Male,20.5,0,0,7.25,S,Third,man,True,Southampton,no,True,7.25,Young adult (19-35),1,No
+0,2,Male,18.0,0,0,13.0,S,Second,man,True,Southampton,no,True,13.0,Teen (13-18),1,No
+0,3,Female,22.0,3,1,25.4667,S,Third,woman,False,Southampton,no,False,25.4667,Young adult (19-35),5,No
+1,1,Female,35.0,1,0,74.776625,S,First,woman,False,Southampton,yes,False,83.475,Young adult (19-35),2,Yes
+0,3,Male,29.0,0,0,7.775,S,Third,man,True,Southampton,no,True,7.775,Young adult (19-35),1,No
+0,2,Male,59.0,0,0,13.5,S,Second,man,True,Southampton,no,True,13.5,Adult (36-60),1,No
+1,3,Female,5.0,4,2,31.3875,S,Third,child,False,Southampton,yes,False,31.3875,Child (0-12),7,Yes
+0,2,Male,24.0,0,0,10.5,S,Second,man,True,Southampton,no,True,10.5,Young adult (19-35),1,No
+0,3,Female,22.0,0,0,7.55,S,Third,woman,False,Southampton,no,True,7.55,Young adult (19-35),1,No
+0,2,Male,44.0,1,0,26.0,S,Second,man,True,Southampton,no,False,26.0,Adult (36-60),2,No
+1,2,Female,8.0,0,2,26.25,S,Second,child,False,Southampton,yes,False,26.25,Child (0-12),3,Yes
+0,2,Male,19.0,0,0,10.5,S,Second,man,True,Southampton,no,True,10.5,Young adult (19-35),1,No
+0,2,Male,33.0,0,0,12.275,S,Second,man,True,Southampton,no,True,12.275,Young adult (19-35),1,No
+0,3,Female,22.0,1,0,14.4542,C,Third,woman,False,Cherbourg,no,False,14.4542,Young adult (19-35),2,No
+0,2,Male,29.0,0,0,10.5,S,Second,man,True,Southampton,no,True,10.5,Young adult (19-35),1,No
+0,3,Male,22.0,0,0,7.125,S,Third,man,True,Southampton,no,True,7.125,Young adult (19-35),1,No
+0,3,Male,30.0,0,0,7.225,C,Third,man,True,Cherbourg,no,True,7.225,Young adult (19-35),1,No
+0,1,Male,44.0,2,0,74.776625,Q,First,man,True,Queenstown,no,False,90.0,Adult (36-60),3,No
+0,3,Female,25.0,0,0,7.775,S,Third,woman,False,Southampton,no,True,7.775,Young adult (19-35),1,No
+1,2,Female,24.0,0,2,14.5,S,Second,woman,False,Southampton,yes,False,14.5,Young adult (19-35),3,Yes
+1,1,Male,37.0,1,1,52.5542,S,First,man,True,Southampton,yes,False,52.5542,Adult (36-60),3,Yes
+0,2,Male,54.0,1,0,26.0,S,Second,man,True,Southampton,no,False,26.0,Adult (36-60),2,No
+0,3,Male,25.0,0,0,7.25,S,Third,man,True,Southampton,no,True,7.25,Young adult (19-35),1,No
+0,3,Female,29.0,1,1,10.4625,S,Third,woman,False,Southampton,no,False,10.4625,Young adult (19-35),3,No
+0,1,Male,62.0,0,0,26.55,S,First,man,True,Southampton,no,True,26.55,Senior (60+),1,No
+0,3,Male,30.0,1,0,16.1,S,Third,man,True,Southampton,no,False,16.1,Young adult (19-35),2,No
+0,3,Female,41.0,0,2,20.2125,S,Third,woman,False,Southampton,no,False,20.2125,Adult (36-60),3,No
+1,3,Female,29.0,0,2,15.2458,C,Third,woman,False,Cherbourg,yes,False,15.2458,Young adult (19-35),3,Yes
+1,1,Female,35.0,0,0,74.776625,C,First,woman,False,Cherbourg,yes,True,79.2,Young adult (19-35),1,Yes
+1,1,Female,30.0,0,0,74.776625,S,First,woman,False,Southampton,yes,True,86.5,Young adult (19-35),1,Yes
+1,1,Female,35.0,0,0,74.776625,C,First,woman,False,Cherbourg,yes,True,512.3292,Young adult (19-35),1,Yes
+1,2,Female,50.0,0,1,26.0,S,Second,woman,False,Southampton,yes,False,26.0,Adult (36-60),2,Yes
+1,3,Male,3.0,4,2,31.3875,S,Third,child,False,Southampton,yes,False,31.3875,Child (0-12),7,Yes
+0,1,Male,52.0,1,1,74.776625,S,First,man,True,Southampton,no,False,79.65,Adult (36-60),3,No
+0,1,Male,40.0,0,0,61.9792,S,First,man,True,Southampton,no,True,61.9792,Adult (36-60),1,No
+0,3,Female,22.0,0,0,7.75,Q,Third,woman,False,Queenstown,no,True,7.75,Young adult (19-35),1,No
+0,2,Male,36.0,0,0,10.5,S,Second,man,True,Southampton,no,True,10.5,Adult (36-60),1,No
+0,3,Male,16.0,4,1,39.6875,S,Third,man,True,Southampton,no,False,39.6875,Teen (13-18),6,No
+1,3,Male,25.0,1,0,7.775,S,Third,man,True,Southampton,yes,False,7.775,Young adult (19-35),2,Yes
+1,1,Female,58.0,0,1,74.776625,S,First,woman,False,Southampton,yes,False,153.4625,Adult (36-60),2,Yes
+1,1,Female,35.0,0,0,74.776625,S,First,woman,False,Southampton,yes,True,135.6333,Young adult (19-35),1,Yes
+0,1,Male,40.0,0,0,31.0,S,First,man,True,Southampton,no,True,31.0,Adult (36-60),1,No
+1,3,Male,25.0,0,0,8.05,S,Third,man,True,Southampton,yes,True,8.05,Young adult (19-35),1,Yes
+1,2,Female,41.0,0,1,19.5,S,Second,woman,False,Southampton,yes,False,19.5,Adult (36-60),2,Yes
+0,1,Male,37.0,0,1,29.7,C,First,man,True,Cherbourg,no,False,29.7,Adult (36-60),2,No
+1,1,Female,62.0,1,0,74.776625,S,First,woman,False,Southampton,yes,False,77.9583,Senior (60+),2,Yes
+0,3,Female,45.0,0,0,7.75,S,Third,woman,False,Southampton,no,True,7.75,Adult (36-60),1,No
+0,2,Male,30.5,0,0,18.75,S,Second,man,True,Southampton,no,True,18.75,Young adult (19-35),1,No
+0,3,Male,7.0,4,1,29.125,Q,Third,child,False,Queenstown,no,False,29.125,Child (0-12),6,No
+1,3,Female,35.0,1,1,20.25,S,Third,woman,False,Southampton,yes,False,20.25,Young adult (19-35),3,Yes
+0,3,Male,62.0,0,0,7.75,Q,Third,man,True,Queenstown,no,True,7.75,Senior (60+),1,No
+0,3,Male,28.0,0,0,7.8542,S,Third,man,True,Southampton,no,True,7.8542,Young adult (19-35),1,No
+0,3,Male,16.0,0,0,9.5,S,Third,man,True,Southampton,no,True,9.5,Teen (13-18),1,No
+1,3,Male,19.0,0,0,8.05,S,Third,man,True,Southampton,yes,True,8.05,Young adult (19-35),1,Yes
+0,1,Male,40.0,0,0,26.0,S,First,man,True,Southampton,no,True,26.0,Adult (36-60),1,No
+0,3,Male,33.0,0,0,8.6625,C,Third,man,True,Cherbourg,no,True,8.6625,Young adult (19-35),1,No
+1,3,Male,30.0,0,0,9.5,S,Third,man,True,Southampton,yes,True,9.5,Young adult (19-35),1,Yes
+0,3,Male,22.0,0,0,7.8958,S,Third,man,True,Southampton,no,True,7.8958,Young adult (19-35),1,No
+1,2,Male,42.0,0,0,13.0,S,Second,man,True,Southampton,yes,True,13.0,Adult (36-60),1,Yes
+1,3,Female,22.0,0,0,7.75,Q,Third,woman,False,Queenstown,yes,True,7.75,Young adult (19-35),1,Yes
+1,1,Female,26.0,0,0,74.776625,S,First,woman,False,Southampton,yes,True,78.85,Young adult (19-35),1,Yes
+1,1,Female,19.0,1,0,74.776625,C,First,woman,False,Cherbourg,yes,False,91.0792,Young adult (19-35),2,Yes
+0,2,Male,36.0,0,0,12.875,C,Second,man,True,Cherbourg,no,True,12.875,Adult (36-60),1,No
+0,3,Female,24.0,0,0,8.85,S,Third,woman,False,Southampton,no,True,8.85,Young adult (19-35),1,No
+0,3,Male,24.0,0,0,7.8958,S,Third,man,True,Southampton,no,True,7.8958,Young adult (19-35),1,No
+0,3,Male,23.5,0,0,7.2292,C,Third,man,True,Cherbourg,no,True,7.2292,Young adult (19-35),1,No
+0,1,Female,2.0,1,2,74.776625,S,First,child,False,Southampton,no,False,151.55,Child (0-12),4,No
+1,1,Male,40.0,0,0,30.5,S,First,man,True,Southampton,yes,True,30.5,Adult (36-60),1,Yes
+1,1,Female,50.0,0,1,74.776625,C,First,woman,False,Cherbourg,yes,False,247.5208,Adult (36-60),2,Yes
+1,3,Male,25.0,2,0,23.25,Q,Third,man,True,Queenstown,yes,False,23.25,Young adult (19-35),3,Yes
+0,3,Male,19.0,0,0,8.05,S,Third,man,True,Southampton,no,True,8.05,Young adult (19-35),1,No
+1,2,Female,28.0,0,0,12.35,Q,Second,woman,False,Queenstown,yes,True,12.35,Young adult (19-35),1,Yes
+1,1,Male,0.92,1,2,74.776625,S,First,child,False,Southampton,yes,False,151.55,Child (0-12),4,Yes
+1,1,Female,35.0,0,0,74.776625,C,First,woman,False,Cherbourg,yes,True,110.8833,Young adult (19-35),1,Yes
+1,1,Female,17.0,1,0,74.776625,C,First,woman,False,Cherbourg,yes,False,108.9,Teen (13-18),2,Yes
+0,2,Male,30.0,1,0,24.0,C,Second,man,True,Cherbourg,no,False,24.0,Young adult (19-35),2,No
+1,1,Female,30.0,0,0,56.9292,C,First,woman,False,Cherbourg,yes,True,56.9292,Young adult (19-35),1,Yes
+1,1,Female,24.0,0,0,74.776625,C,First,woman,False,Cherbourg,yes,True,83.1583,Young adult (19-35),1,Yes
+1,1,Female,18.0,2,2,74.776625,C,First,woman,False,Cherbourg,yes,False,262.375,Teen (13-18),5,Yes
+0,2,Female,26.0,1,1,26.0,S,Second,woman,False,Southampton,no,False,26.0,Young adult (19-35),3,No
+0,2,Male,43.0,1,1,26.25,S,Second,man,True,Southampton,no,False,26.25,Adult (36-60),3,No
+1,3,Female,26.0,0,0,7.8542,S,Third,woman,False,Southampton,yes,True,7.8542,Young adult (19-35),1,Yes
+1,2,Female,24.0,1,0,26.0,S,Second,woman,False,Southampton,yes,False,26.0,Young adult (19-35),2,Yes
+0,2,Male,54.0,0,0,14.0,S,Second,man,True,Southampton,no,True,14.0,Adult (36-60),1,No
+1,1,Female,31.0,0,2,74.776625,S,First,woman,False,Southampton,yes,False,164.8667,Young adult (19-35),3,Yes
+1,1,Female,40.0,1,1,74.776625,C,First,woman,False,Cherbourg,yes,False,134.5,Adult (36-60),3,Yes
+0,3,Male,27.0,0,0,7.8958,S,Third,man,True,Southampton,no,True,7.8958,Young adult (19-35),1,No
+1,2,Female,30.0,0,0,12.35,Q,Second,woman,False,Queenstown,yes,True,12.35,Young adult (19-35),1,Yes
+1,2,Female,22.0,1,1,29.0,S,Second,woman,False,Southampton,yes,False,29.0,Young adult (19-35),3,Yes
+1,1,Female,36.0,0,0,74.776625,C,First,woman,False,Cherbourg,yes,True,135.6333,Adult (36-60),1,Yes
+0,3,Male,61.0,0,0,6.2375,S,Third,man,True,Southampton,no,True,6.2375,Senior (60+),1,No
+1,2,Female,36.0,0,0,13.0,S,Second,woman,False,Southampton,yes,True,13.0,Adult (36-60),1,Yes
+1,3,Female,31.0,1,1,20.525,S,Third,woman,False,Southampton,yes,False,20.525,Young adult (19-35),3,Yes
+1,1,Female,16.0,0,1,57.9792,C,First,woman,False,Cherbourg,yes,False,57.9792,Teen (13-18),2,Yes
+1,3,Female,22.0,2,0,23.25,Q,Third,woman,False,Queenstown,yes,False,23.25,Young adult (19-35),3,Yes
+0,1,Male,45.5,0,0,28.5,S,First,man,True,Southampton,no,True,28.5,Adult (36-60),1,No
+0,1,Male,38.0,0,1,74.776625,S,First,man,True,Southampton,no,False,153.4625,Adult (36-60),2,No
+0,3,Male,16.0,2,0,18.0,S,Third,man,True,Southampton,no,False,18.0,Teen (13-18),3,No
+1,1,Female,35.0,1,0,74.776625,S,First,woman,False,Southampton,yes,False,133.65,Young adult (19-35),2,Yes
+0,1,Male,29.0,1,0,66.6,S,First,man,True,Southampton,no,False,66.6,Young adult (19-35),2,No
+1,1,Female,41.0,0,0,74.776625,C,First,woman,False,Cherbourg,yes,True,134.5,Adult (36-60),1,Yes
+1,3,Male,45.0,0,0,8.05,S,Third,man,True,Southampton,yes,True,8.05,Adult (36-60),1,Yes
+0,1,Male,45.0,0,0,35.5,S,First,man,True,Southampton,no,True,35.5,Adult (36-60),1,No
+1,2,Male,2.0,1,1,26.0,S,Second,child,False,Southampton,yes,False,26.0,Child (0-12),3,Yes
+1,1,Female,24.0,3,2,74.776625,S,First,woman,False,Southampton,yes,False,263.0,Young adult (19-35),6,Yes
+0,2,Male,28.0,0,0,13.0,S,Second,man,True,Southampton,no,True,13.0,Young adult (19-35),1,No
+0,2,Male,36.0,0,0,13.0,S,Second,man,True,Southampton,no,True,13.0,Adult (36-60),1,No
+1,2,Female,24.0,0,0,13.0,S,Second,woman,False,Southampton,yes,True,13.0,Young adult (19-35),1,Yes
+1,2,Female,40.0,0,0,13.0,S,Second,woman,False,Southampton,yes,True,13.0,Adult (36-60),1,Yes
+1,3,Female,22.0,1,0,16.1,S,Third,woman,False,Southampton,yes,False,16.1,Young adult (19-35),2,Yes
+1,3,Male,3.0,1,1,15.9,S,Third,child,False,Southampton,yes,False,15.9,Child (0-12),3,Yes
+0,3,Male,42.0,0,0,8.6625,S,Third,man,True,Southampton,no,True,8.6625,Adult (36-60),1,No
+0,3,Male,23.0,0,0,9.225,S,Third,man,True,Southampton,no,True,9.225,Young adult (19-35),1,No
+0,1,Male,40.0,0,0,35.0,S,First,man,True,Southampton,no,True,35.0,Adult (36-60),1,No
+0,3,Male,15.0,1,1,7.2292,C,Third,child,False,Cherbourg,no,False,7.2292,Teen (13-18),3,No
+0,3,Male,25.0,1,0,17.8,S,Third,man,True,Southampton,no,False,17.8,Young adult (19-35),2,No
+1,1,Female,22.0,0,1,55.0,S,First,woman,False,Southampton,yes,False,55.0,Young adult (19-35),2,Yes
+0,2,Female,38.0,0,0,13.0,S,Second,woman,False,Southampton,no,True,13.0,Adult (36-60),1,No
+0,3,Male,40.0,1,4,27.9,S,Third,man,True,Southampton,no,False,27.9,Adult (36-60),6,No
+0,2,Male,29.0,1,0,27.7208,C,Second,man,True,Cherbourg,no,False,27.7208,Young adult (19-35),2,No
+0,3,Female,45.0,0,1,14.4542,C,Third,woman,False,Cherbourg,no,False,14.4542,Adult (36-60),2,No
+0,3,Male,35.0,0,0,7.05,S,Third,man,True,Southampton,no,True,7.05,Young adult (19-35),1,No
+0,3,Male,30.0,0,0,7.25,S,Third,man,True,Southampton,no,True,7.25,Young adult (19-35),1,No
+1,1,Female,60.0,1,0,74.776625,C,First,woman,False,Cherbourg,yes,False,75.25,Adult (36-60),2,Yes
+1,3,Female,22.0,0,0,7.2292,C,Third,woman,False,Cherbourg,yes,True,7.2292,Young adult (19-35),1,Yes
+1,1,Female,24.0,0,0,69.3,C,First,woman,False,Cherbourg,yes,True,69.3,Young adult (19-35),1,Yes
+1,1,Male,25.0,1,0,55.4417,C,First,man,True,Cherbourg,yes,False,55.4417,Young adult (19-35),2,Yes
+0,3,Male,18.0,1,0,6.4958,S,Third,man,True,Southampton,no,False,6.4958,Teen (13-18),2,No
+0,3,Male,19.0,0,0,8.05,S,Third,man,True,Southampton,no,True,8.05,Young adult (19-35),1,No
+0,1,Male,22.0,0,0,74.776625,C,First,man,True,Cherbourg,no,True,135.6333,Young adult (19-35),1,No
+0,3,Female,3.0,3,1,21.075,S,Third,child,False,Southampton,no,False,21.075,Child (0-12),5,No
+1,1,Female,35.0,1,0,74.776625,C,First,woman,False,Cherbourg,yes,False,82.1708,Young adult (19-35),2,Yes
+1,3,Female,22.0,0,0,7.25,S,Third,woman,False,Southampton,yes,True,7.25,Young adult (19-35),1,Yes
+0,1,Male,27.0,0,2,74.776625,C,First,man,True,Cherbourg,no,False,211.5,Young adult (19-35),3,No
+0,3,Male,20.0,0,0,4.0125,C,Third,man,True,Cherbourg,no,True,4.0125,Young adult (19-35),1,No
+0,3,Male,19.0,0,0,7.775,S,Third,man,True,Southampton,no,True,7.775,Young adult (19-35),1,No
+1,1,Female,42.0,0,0,74.776625,C,First,woman,False,Cherbourg,yes,True,227.525,Adult (36-60),1,Yes
+1,3,Female,1.0,0,2,15.7417,C,Third,child,False,Cherbourg,yes,False,15.7417,Child (0-12),3,Yes
+0,3,Male,32.0,0,0,7.925,S,Third,man,True,Southampton,no,True,7.925,Young adult (19-35),1,No
+1,1,Female,35.0,1,0,52.0,S,First,woman,False,Southampton,yes,False,52.0,Young adult (19-35),2,Yes
+0,2,Male,18.0,0,0,73.5,S,Second,man,True,Southampton,no,True,73.5,Teen (13-18),1,No
+0,3,Male,1.0,5,2,46.9,S,Third,child,False,Southampton,no,False,46.9,Child (0-12),8,No
+1,2,Female,36.0,0,0,13.0,S,Second,woman,False,Southampton,yes,True,13.0,Adult (36-60),1,Yes
+0,3,Male,25.0,0,0,7.7292,Q,Third,man,True,Queenstown,no,True,7.7292,Young adult (19-35),1,No
+1,2,Female,17.0,0,0,12.0,C,Second,woman,False,Cherbourg,yes,True,12.0,Teen (13-18),1,Yes
+1,1,Male,36.0,1,2,74.776625,S,First,man,True,Southampton,yes,False,120.0,Adult (36-60),4,Yes
+1,3,Male,21.0,0,0,7.7958,S,Third,man,True,Southampton,yes,True,7.7958,Young adult (19-35),1,Yes
+0,3,Male,28.0,2,0,7.925,S,Third,man,True,Southampton,no,False,7.925,Young adult (19-35),3,No
+1,1,Female,23.0,1,0,74.776625,C,First,woman,False,Cherbourg,yes,False,113.275,Young adult (19-35),2,Yes
+1,3,Female,24.0,0,2,16.7,S,Third,woman,False,Southampton,yes,False,16.7,Young adult (19-35),3,Yes
+0,3,Male,22.0,0,0,7.7958,S,Third,man,True,Southampton,no,True,7.7958,Young adult (19-35),1,No
+0,3,Female,31.0,0,0,7.8542,S,Third,woman,False,Southampton,no,True,7.8542,Young adult (19-35),1,No
+0,2,Male,46.0,0,0,26.0,S,Second,man,True,Southampton,no,True,26.0,Adult (36-60),1,No
+0,2,Male,23.0,0,0,10.5,S,Second,man,True,Southampton,no,True,10.5,Young adult (19-35),1,No
+1,2,Female,28.0,0,0,12.65,S,Second,woman,False,Southampton,yes,True,12.65,Young adult (19-35),1,Yes
+1,3,Male,39.0,0,0,7.925,S,Third,man,True,Southampton,yes,True,7.925,Adult (36-60),1,Yes
+0,3,Male,26.0,0,0,8.05,S,Third,man,True,Southampton,no,True,8.05,Young adult (19-35),1,No
+0,3,Female,21.0,1,0,9.825,S,Third,woman,False,Southampton,no,False,9.825,Young adult (19-35),2,No
+0,3,Male,28.0,1,0,15.85,S,Third,man,True,Southampton,no,False,15.85,Young adult (19-35),2,No
+0,3,Female,20.0,0,0,8.6625,S,Third,woman,False,Southampton,no,True,8.6625,Young adult (19-35),1,No
+0,2,Male,34.0,1,0,21.0,S,Second,man,True,Southampton,no,False,21.0,Young adult (19-35),2,No
+0,3,Male,51.0,0,0,7.75,S,Third,man,True,Southampton,no,True,7.75,Adult (36-60),1,No
+1,2,Male,3.0,1,1,18.75,S,Second,child,False,Southampton,yes,False,18.75,Child (0-12),3,Yes
+0,3,Male,21.0,0,0,7.775,S,Third,man,True,Southampton,no,True,7.775,Young adult (19-35),1,No
+0,3,Male,25.0,0,0,6.8583,Q,Third,man,True,Queenstown,no,True,6.8583,Young adult (19-35),1,No
+1,1,Female,33.0,1,0,74.776625,Q,First,woman,False,Queenstown,yes,False,90.0,Young adult (19-35),2,Yes
+1,3,Male,44.0,0,0,7.925,S,Third,man,True,Southampton,yes,True,7.925,Adult (36-60),1,Yes
+0,3,Female,22.0,0,0,8.05,S,Third,woman,False,Southampton,no,True,8.05,Young adult (19-35),1,No
+1,2,Female,34.0,1,1,32.5,S,Second,woman,False,Southampton,yes,False,32.5,Young adult (19-35),3,Yes
+1,2,Female,18.0,0,2,13.0,S,Second,woman,False,Southampton,yes,False,13.0,Teen (13-18),3,Yes
+0,3,Female,10.0,0,2,24.15,S,Third,child,False,Southampton,no,False,24.15,Child (0-12),3,No
+0,3,Male,21.0,0,0,7.7333,Q,Third,man,True,Queenstown,no,True,7.7333,Young adult (19-35),1,No
+0,3,Male,29.0,0,0,7.875,S,Third,man,True,Southampton,no,True,7.875,Young adult (19-35),1,No
+0,3,Female,28.0,1,1,14.4,S,Third,woman,False,Southampton,no,False,14.4,Young adult (19-35),3,No
+0,3,Male,18.0,1,1,20.2125,S,Third,man,True,Southampton,no,False,20.2125,Teen (13-18),3,No
+1,2,Female,28.0,1,0,26.0,S,Second,woman,False,Southampton,yes,False,26.0,Young adult (19-35),2,Yes
+1,2,Female,19.0,0,0,26.0,S,Second,woman,False,Southampton,yes,True,26.0,Young adult (19-35),1,Yes
+1,3,Male,32.0,0,0,8.05,S,Third,man,True,Southampton,yes,True,8.05,Young adult (19-35),1,Yes
+1,1,Male,28.0,0,0,26.55,S,First,man,True,Southampton,yes,True,26.55,Young adult (19-35),1,Yes
+1,2,Female,42.0,1,0,26.0,S,Second,woman,False,Southampton,yes,False,26.0,Adult (36-60),2,Yes
+0,3,Male,17.0,0,0,7.125,S,Third,man,True,Southampton,no,True,7.125,Teen (13-18),1,No
+0,1,Male,50.0,1,0,55.9,S,First,man,True,Southampton,no,False,55.9,Adult (36-60),2,No
+1,1,Female,14.0,1,2,74.776625,S,First,child,False,Southampton,yes,False,120.0,Teen (13-18),4,Yes
+0,3,Female,21.0,2,2,34.375,S,Third,woman,False,Southampton,no,False,34.375,Young adult (19-35),5,No
+1,2,Female,24.0,2,3,18.75,S,Second,woman,False,Southampton,yes,False,18.75,Young adult (19-35),6,Yes
+0,1,Male,62.0,1,4,74.776625,S,First,man,True,Southampton,no,False,263.0,Senior (60+),6,No
+0,2,Male,31.0,0,0,10.5,S,Second,man,True,Southampton,no,True,10.5,Young adult (19-35),1,No
+1,2,Female,45.0,1,1,26.25,S,Second,woman,False,Southampton,yes,False,26.25,Adult (36-60),3,Yes
+0,3,Male,20.0,0,0,9.5,S,Third,man,True,Southampton,no,True,9.5,Young adult (19-35),1,No
+0,3,Male,25.0,1,0,7.775,S,Third,man,True,Southampton,no,False,7.775,Young adult (19-35),2,No
+1,2,Female,28.0,0,0,13.0,S,Second,woman,False,Southampton,yes,True,13.0,Young adult (19-35),1,Yes
+1,3,Male,25.0,0,0,8.1125,S,Third,man,True,Southampton,yes,True,8.1125,Young adult (19-35),1,Yes
+1,1,Male,4.0,0,2,74.776625,S,First,child,False,Southampton,yes,False,81.8583,Child (0-12),3,Yes
+1,2,Female,13.0,0,1,19.5,S,Second,child,False,Southampton,yes,False,19.5,Teen (13-18),2,Yes
+1,1,Male,34.0,0,0,26.55,S,First,man,True,Southampton,yes,True,26.55,Young adult (19-35),1,Yes
+1,3,Female,5.0,2,1,19.2583,C,Third,child,False,Cherbourg,yes,False,19.2583,Child (0-12),4,Yes
+1,1,Male,52.0,0,0,30.5,S,First,man,True,Southampton,yes,True,30.5,Adult (36-60),1,Yes
+0,2,Male,36.0,1,2,27.75,S,Second,man,True,Southampton,no,False,27.75,Adult (36-60),4,No
+0,3,Male,25.0,1,0,19.9667,S,Third,man,True,Southampton,no,False,19.9667,Young adult (19-35),2,No
+0,1,Male,30.0,0,0,27.75,C,First,man,True,Cherbourg,no,True,27.75,Young adult (19-35),1,No
+1,1,Male,49.0,1,0,74.776625,C,First,man,True,Cherbourg,yes,False,89.1042,Adult (36-60),2,Yes
+1,3,Male,29.0,0,0,7.8958,C,Third,man,True,Cherbourg,yes,True,7.8958,Young adult (19-35),1,Yes
+0,1,Male,62.0,0,0,26.55,S,First,man,True,Southampton,no,True,26.55,Senior (60+),1,No
+1,1,Female,35.0,1,0,51.8625,S,First,woman,False,Southampton,yes,False,51.8625,Young adult (19-35),2,Yes
+1,2,Female,50.0,0,0,10.5,S,Second,woman,False,Southampton,yes,True,10.5,Adult (36-60),1,Yes
+1,1,Male,48.0,0,0,26.55,S,First,man,True,Southampton,yes,True,26.55,Adult (36-60),1,Yes
+0,3,Male,34.0,0,0,8.05,S,Third,man,True,Southampton,no,True,8.05,Young adult (19-35),1,No
+0,1,Male,47.0,0,0,38.5,S,First,man,True,Southampton,no,True,38.5,Adult (36-60),1,No
+0,2,Male,48.0,0,0,13.0,S,Second,man,True,Southampton,no,True,13.0,Adult (36-60),1,No
+0,3,Male,38.0,0,0,7.05,S,Third,man,True,Southampton,no,True,7.05,Adult (36-60),1,No
+0,1,Male,56.0,0,0,26.55,S,First,man,True,Southampton,no,True,26.55,Adult (36-60),1,No
+0,3,Male,25.0,0,0,7.725,Q,Third,man,True,Queenstown,no,True,7.725,Young adult (19-35),1,No
+1,3,Female,0.75,2,1,19.2583,C,Third,child,False,Cherbourg,yes,False,19.2583,Child (0-12),4,Yes
+0,3,Male,38.0,0,0,8.6625,S,Third,man,True,Southampton,no,True,8.6625,Adult (36-60),1,No
+1,2,Female,33.0,1,2,27.75,S,Second,woman,False,Southampton,yes,False,27.75,Young adult (19-35),4,Yes
+1,2,Female,23.0,0,0,13.7917,C,Second,woman,False,Cherbourg,yes,True,13.7917,Young adult (19-35),1,Yes
+0,3,Female,22.0,0,0,9.8375,S,Third,woman,False,Southampton,no,True,9.8375,Young adult (19-35),1,No
+0,1,Male,40.0,0,0,52.0,S,First,man,True,Southampton,no,True,52.0,Adult (36-60),1,No
+0,3,Male,29.0,1,0,7.0458,S,Third,man,True,Southampton,no,False,7.0458,Young adult (19-35),2,No
+0,3,Male,22.0,0,0,7.5208,S,Third,man,True,Southampton,no,True,7.5208,Young adult (19-35),1,No
+1,3,Female,2.0,0,1,12.2875,S,Third,child,False,Southampton,yes,False,12.2875,Child (0-12),2,Yes
+0,3,Male,9.0,5,2,46.9,S,Third,child,False,Southampton,no,False,46.9,Child (0-12),8,No
+0,3,Male,50.0,0,0,8.05,S,Third,man,True,Southampton,no,True,8.05,Adult (36-60),1,No
+1,3,Female,62.0,0,0,9.5875,S,Third,woman,False,Southampton,yes,True,9.5875,Senior (60+),1,Yes
+1,1,Male,25.0,1,0,74.776625,C,First,man,True,Cherbourg,yes,False,91.0792,Young adult (19-35),2,Yes
+1,1,Female,35.0,1,0,74.776625,S,First,woman,False,Southampton,yes,False,90.0,Young adult (19-35),2,Yes
+0,1,Male,58.0,0,0,29.7,C,First,man,True,Cherbourg,no,True,29.7,Adult (36-60),1,No
+1,3,Male,9.0,1,1,15.9,S,Third,child,False,Southampton,yes,False,15.9,Child (0-12),3,Yes
+0,3,Male,21.0,0,0,7.25,S,Third,man,True,Southampton,no,True,7.25,Young adult (19-35),1,No
+0,1,Male,55.0,0,0,30.5,S,First,man,True,Southampton,no,True,30.5,Adult (36-60),1,No
+0,1,Male,62.0,0,0,49.5042,C,First,man,True,Cherbourg,no,True,49.5042,Senior (60+),1,No
+0,3,Male,25.0,0,0,14.4583,C,Third,man,True,Cherbourg,no,True,14.4583,Young adult (19-35),1,No
+1,1,Female,54.0,1,0,74.776625,C,First,woman,False,Cherbourg,yes,False,78.2667,Adult (36-60),2,Yes
+0,3,Male,25.0,0,0,15.1,S,Third,man,True,Southampton,no,True,15.1,Young adult (19-35),1,No
+0,1,Female,25.0,1,2,74.776625,S,First,woman,False,Southampton,no,False,151.55,Young adult (19-35),4,No
+0,3,Male,24.0,0,0,7.7958,S,Third,man,True,Southampton,no,True,7.7958,Young adult (19-35),1,No
+0,3,Female,21.0,0,0,7.75,Q,Third,woman,False,Queenstown,no,True,7.75,Young adult (19-35),1,No
+0,3,Female,22.0,0,0,7.6292,Q,Third,woman,False,Queenstown,no,True,7.6292,Young adult (19-35),1,No
+0,3,Female,37.0,0,0,9.5875,S,Third,woman,False,Southampton,no,True,9.5875,Adult (36-60),1,No
+1,1,Female,16.0,0,0,74.776625,S,First,woman,False,Southampton,yes,True,86.5,Teen (13-18),1,Yes
+0,1,Male,18.0,1,0,74.776625,C,First,man,True,Cherbourg,no,False,108.9,Teen (13-18),2,No
+1,2,Female,33.0,0,2,26.0,S,Second,woman,False,Southampton,yes,False,26.0,Young adult (19-35),3,Yes
+1,1,Male,40.0,0,0,26.55,S,First,man,True,Southampton,yes,True,26.55,Adult (36-60),1,Yes
+0,3,Male,28.0,0,0,22.525,S,Third,man,True,Southampton,no,True,22.525,Young adult (19-35),1,No
+1,3,Male,26.0,0,0,56.4958,S,Third,man,True,Southampton,yes,True,56.4958,Young adult (19-35),1,Yes
+1,3,Male,29.0,0,0,7.75,Q,Third,man,True,Queenstown,yes,True,7.75,Young adult (19-35),1,Yes
+1,1,Male,36.0,0,0,26.2875,S,First,man,True,Southampton,yes,True,26.2875,Adult (36-60),1,Yes
+1,1,Female,54.0,1,0,59.4,C,First,woman,False,Cherbourg,yes,False,59.4,Adult (36-60),2,Yes
+0,3,Male,24.0,0,0,7.4958,S,Third,man,True,Southampton,no,True,7.4958,Young adult (19-35),1,No
+0,1,Male,47.0,0,0,34.0208,S,First,man,True,Southampton,no,True,34.0208,Adult (36-60),1,No
+1,2,Female,34.0,0,0,10.5,S,Second,woman,False,Southampton,yes,True,10.5,Young adult (19-35),1,Yes
+0,3,Male,25.0,0,0,24.15,Q,Third,man,True,Queenstown,no,True,24.15,Young adult (19-35),1,No
+1,2,Female,36.0,1,0,26.0,S,Second,woman,False,Southampton,yes,False,26.0,Adult (36-60),2,Yes
+0,3,Male,32.0,0,0,7.8958,S,Third,man,True,Southampton,no,True,7.8958,Young adult (19-35),1,No
+1,1,Female,30.0,0,0,74.776625,S,First,woman,False,Southampton,yes,True,93.5,Young adult (19-35),1,Yes
+1,1,Female,44.0,0,1,57.9792,C,First,woman,False,Cherbourg,yes,False,57.9792,Adult (36-60),2,Yes
+0,3,Male,25.0,0,0,7.2292,C,Third,man,True,Cherbourg,no,True,7.2292,Young adult (19-35),1,No
+0,3,Male,40.5,0,0,7.75,Q,Third,man,True,Queenstown,no,True,7.75,Adult (36-60),1,No
+0,1,Male,40.0,0,0,74.776625,S,First,man,True,Southampton,no,True,221.7792,Adult (36-60),1,No
+0,3,Male,39.0,0,0,7.925,S,Third,man,True,Southampton,no,True,7.925,Adult (36-60),1,No
+0,2,Male,23.0,2,1,11.5,S,Second,man,True,Southampton,no,False,11.5,Young adult (19-35),4,No
+1,2,Female,2.0,1,1,26.0,S,Second,child,False,Southampton,yes,False,26.0,Child (0-12),3,Yes
+0,3,Male,17.0,1,1,7.2292,C,Third,man,True,Cherbourg,no,False,7.2292,Teen (13-18),3,No
+1,3,Female,22.0,0,2,22.3583,C,Third,woman,False,Cherbourg,yes,False,22.3583,Young adult (19-35),3,Yes
+0,3,Female,30.0,0,0,8.6625,S,Third,woman,False,Southampton,no,True,8.6625,Young adult (19-35),1,No
+1,2,Female,7.0,0,2,26.25,S,Second,child,False,Southampton,yes,False,26.25,Child (0-12),3,Yes
+0,1,Male,45.0,0,0,26.55,S,First,man,True,Southampton,no,True,26.55,Adult (36-60),1,No
+1,1,Female,30.0,0,0,74.776625,C,First,woman,False,Cherbourg,yes,True,106.425,Young adult (19-35),1,Yes
+0,3,Male,25.0,0,0,14.5,S,Third,man,True,Southampton,no,True,14.5,Young adult (19-35),1,No
+1,1,Female,22.0,0,2,49.5,C,First,woman,False,Cherbourg,yes,False,49.5,Young adult (19-35),3,Yes
+1,1,Female,36.0,0,2,71.0,S,First,woman,False,Southampton,yes,False,71.0,Adult (36-60),3,Yes
+0,3,Female,9.0,4,2,31.275,S,Third,child,False,Southampton,no,False,31.275,Child (0-12),7,No
+0,3,Female,11.0,4,2,31.275,S,Third,child,False,Southampton,no,False,31.275,Child (0-12),7,No
+1,2,Male,32.0,1,0,26.0,S,Second,man,True,Southampton,yes,False,26.0,Young adult (19-35),2,Yes
+0,1,Male,50.0,1,0,74.776625,C,First,man,True,Cherbourg,no,False,106.425,Adult (36-60),2,No
+0,1,Male,62.0,0,0,26.0,S,First,man,True,Southampton,no,True,26.0,Senior (60+),1,No
+1,2,Female,19.0,1,0,26.0,S,Second,woman,False,Southampton,yes,False,26.0,Young adult (19-35),2,Yes
+1,2,Male,30.5,0,0,13.8625,C,Second,man,True,Cherbourg,yes,True,13.8625,Young adult (19-35),1,Yes
+0,3,Male,33.0,1,1,20.525,S,Third,man,True,Southampton,no,False,20.525,Young adult (19-35),3,No
+1,2,Male,8.0,1,1,36.75,S,Second,child,False,Southampton,yes,False,36.75,Child (0-12),3,Yes
+1,1,Male,17.0,0,2,74.776625,C,First,man,True,Cherbourg,yes,False,110.8833,Teen (13-18),3,Yes
+0,2,Male,27.0,0,0,26.0,S,Second,man,True,Southampton,no,True,26.0,Young adult (19-35),1,No
+0,3,Male,25.0,0,0,7.8292,Q,Third,man,True,Queenstown,no,True,7.8292,Young adult (19-35),1,No
+1,3,Male,22.0,0,0,7.225,C,Third,man,True,Cherbourg,yes,True,7.225,Young adult (19-35),1,Yes
+1,3,Female,22.0,0,0,7.775,S,Third,woman,False,Southampton,yes,True,7.775,Young adult (19-35),1,Yes
+0,1,Male,62.0,0,0,26.55,S,First,man,True,Southampton,no,True,26.55,Senior (60+),1,No
+1,1,Female,48.0,1,0,39.6,C,First,woman,False,Cherbourg,yes,False,39.6,Adult (36-60),2,Yes
+0,1,Male,40.0,0,0,74.776625,C,First,man,True,Cherbourg,no,True,227.525,Adult (36-60),1,No
+1,1,Female,39.0,1,1,74.776625,S,First,woman,False,Southampton,yes,False,79.65,Adult (36-60),3,Yes
+1,3,Female,36.0,1,0,17.4,S,Third,woman,False,Southampton,yes,False,17.4,Adult (36-60),2,Yes
+0,3,Male,40.0,0,0,7.8958,S,Third,man,True,Southampton,no,True,7.8958,Adult (36-60),1,No
+0,2,Male,28.0,0,0,13.5,S,Second,man,True,Southampton,no,True,13.5,Young adult (19-35),1,No
+0,3,Male,24.0,2,0,24.15,S,Third,man,True,Southampton,no,False,24.15,Young adult (19-35),3,No
+0,3,Male,19.0,0,0,7.8958,S,Third,man,True,Southampton,no,True,7.8958,Young adult (19-35),1,No
+0,3,Female,29.0,0,4,21.075,S,Third,woman,False,Southampton,no,False,21.075,Young adult (19-35),5,No
+1,3,Male,32.0,0,0,7.8542,S,Third,man,True,Southampton,yes,True,7.8542,Young adult (19-35),1,Yes
+1,2,Male,62.0,0,0,10.5,S,Second,man,True,Southampton,yes,True,10.5,Senior (60+),1,Yes
+1,1,Female,53.0,2,0,51.4792,S,First,woman,False,Southampton,yes,False,51.4792,Adult (36-60),3,Yes
+1,1,Male,36.0,0,0,26.3875,S,First,man,True,Southampton,yes,True,26.3875,Adult (36-60),1,Yes
+0,3,Male,16.0,0,0,8.05,S,Third,man,True,Southampton,no,True,8.05,Teen (13-18),1,No
+0,3,Male,19.0,0,0,14.5,S,Third,man,True,Southampton,no,True,14.5,Young adult (19-35),1,No
+1,2,Female,34.0,0,0,13.0,S,Second,woman,False,Southampton,yes,True,13.0,Young adult (19-35),1,Yes
+1,1,Female,39.0,1,0,55.9,S,First,woman,False,Southampton,yes,False,55.9,Adult (36-60),2,Yes
+0,3,Female,22.0,1,0,14.4583,C,Third,woman,False,Cherbourg,no,False,14.4583,Young adult (19-35),2,No
+1,3,Male,32.0,0,0,7.925,S,Third,man,True,Southampton,yes,True,7.925,Young adult (19-35),1,Yes
+1,2,Female,25.0,1,1,30.0,S,Second,woman,False,Southampton,yes,False,30.0,Young adult (19-35),3,Yes
+1,1,Female,39.0,1,1,74.776625,C,First,woman,False,Cherbourg,yes,False,110.8833,Adult (36-60),3,Yes
+0,2,Male,54.0,0,0,26.0,S,Second,man,True,Southampton,no,True,26.0,Adult (36-60),1,No
+0,1,Male,36.0,0,0,40.125,C,First,man,True,Cherbourg,no,True,40.125,Adult (36-60),1,No
+0,3,Male,25.0,0,0,8.7125,C,Third,man,True,Cherbourg,no,True,8.7125,Young adult (19-35),1,No
+1,1,Female,18.0,0,2,74.776625,S,First,woman,False,Southampton,yes,False,79.65,Teen (13-18),3,Yes
+0,2,Male,47.0,0,0,15.0,S,Second,man,True,Southampton,no,True,15.0,Adult (36-60),1,No
+1,1,Male,60.0,1,1,74.776625,C,First,man,True,Cherbourg,yes,False,79.2,Adult (36-60),3,Yes
+0,3,Male,35.0,0,0,7.125,S,Third,man,True,Southampton,no,True,7.125,Young adult (19-35),1,No
+1,1,Female,52.0,1,0,74.776625,C,First,woman,False,Cherbourg,yes,False,78.2667,Adult (36-60),2,Yes
+0,3,Male,47.0,0,0,7.25,S,Third,man,True,Southampton,no,True,7.25,Adult (36-60),1,No
+0,3,Female,22.0,0,2,7.75,Q,Third,woman,False,Queenstown,no,False,7.75,Young adult (19-35),3,No
+0,2,Male,37.0,1,0,26.0,S,Second,man,True,Southampton,no,False,26.0,Adult (36-60),2,No
+0,3,Male,36.0,1,1,24.15,S,Third,man,True,Southampton,no,False,24.15,Adult (36-60),3,No
+1,2,Female,28.0,0,0,33.0,S,Second,woman,False,Southampton,yes,True,33.0,Young adult (19-35),1,Yes
+0,3,Male,49.0,0,0,8.05,S,Third,man,True,Southampton,no,True,8.05,Adult (36-60),1,No
+1,1,Male,49.0,1,0,56.9292,C,First,man,True,Cherbourg,yes,False,56.9292,Adult (36-60),2,Yes
+1,2,Female,24.0,2,1,27.0,S,Second,woman,False,Southampton,yes,False,27.0,Young adult (19-35),4,Yes
+0,1,Male,40.0,0,0,42.4,S,First,man,True,Southampton,no,True,42.4,Adult (36-60),1,No
+0,3,Male,44.0,0,0,8.05,S,Third,man,True,Southampton,no,True,8.05,Adult (36-60),1,No
+1,1,Male,35.0,0,0,26.55,C,First,man,True,Cherbourg,yes,True,26.55,Young adult (19-35),1,Yes
+0,3,Male,36.0,1,0,15.55,S,Third,man,True,Southampton,no,False,15.55,Adult (36-60),2,No
+0,3,Male,30.0,0,0,7.8958,S,Third,man,True,Southampton,no,True,7.8958,Young adult (19-35),1,No
+1,1,Male,27.0,0,0,30.5,S,First,man,True,Southampton,yes,True,30.5,Young adult (19-35),1,Yes
+1,2,Female,22.0,1,2,41.5792,C,Second,woman,False,Cherbourg,yes,False,41.5792,Young adult (19-35),4,Yes
+1,1,Female,40.0,0,0,74.776625,S,First,woman,False,Southampton,yes,True,153.4625,Adult (36-60),1,Yes
+0,3,Female,39.0,1,5,31.275,S,Third,woman,False,Southampton,no,False,31.275,Adult (36-60),7,No
+0,3,Male,25.0,0,0,7.05,S,Third,man,True,Southampton,no,True,7.05,Young adult (19-35),1,No
+1,2,Female,24.0,1,2,65.0,S,Second,woman,False,Southampton,yes,False,65.0,Young adult (19-35),4,Yes
+0,3,Male,34.0,1,1,14.4,S,Third,man,True,Southampton,no,False,14.4,Young adult (19-35),3,No
+0,3,Female,26.0,1,0,16.1,S,Third,woman,False,Southampton,no,False,16.1,Young adult (19-35),2,No
+1,2,Female,4.0,2,1,39.0,S,Second,child,False,Southampton,yes,False,39.0,Child (0-12),4,Yes
+0,2,Male,26.0,0,0,10.5,S,Second,man,True,Southampton,no,True,10.5,Young adult (19-35),1,No
+0,3,Male,27.0,1,0,14.4542,C,Third,man,True,Cherbourg,no,False,14.4542,Young adult (19-35),2,No
+1,1,Male,42.0,1,0,52.5542,S,First,man,True,Southampton,yes,False,52.5542,Adult (36-60),2,Yes
+1,3,Male,20.0,1,1,15.7417,C,Third,man,True,Cherbourg,yes,False,15.7417,Young adult (19-35),3,Yes
+0,3,Male,21.0,0,0,7.8542,S,Third,man,True,Southampton,no,True,7.8542,Young adult (19-35),1,No
+0,3,Male,21.0,0,0,16.1,S,Third,man,True,Southampton,no,True,16.1,Young adult (19-35),1,No
+0,1,Male,61.0,0,0,32.3208,S,First,man,True,Southampton,no,True,32.3208,Senior (60+),1,No
+0,2,Male,57.0,0,0,12.35,Q,Second,man,True,Queenstown,no,True,12.35,Adult (36-60),1,No
+1,1,Female,21.0,0,0,74.776625,S,First,woman,False,Southampton,yes,True,77.9583,Young adult (19-35),1,Yes
+0,3,Male,26.0,0,0,7.8958,S,Third,man,True,Southampton,no,True,7.8958,Young adult (19-35),1,No
+0,3,Male,25.0,0,0,7.7333,Q,Third,man,True,Queenstown,no,True,7.7333,Young adult (19-35),1,No
+1,1,Male,62.0,0,0,30.0,S,First,man,True,Southampton,yes,True,30.0,Senior (60+),1,Yes
+0,3,Male,51.0,0,0,7.0542,S,Third,man,True,Southampton,no,True,7.0542,Adult (36-60),1,No
+1,1,Male,32.0,0,0,30.5,C,First,man,True,Cherbourg,yes,True,30.5,Young adult (19-35),1,Yes
+0,1,Male,40.0,0,0,61.9792,S,First,man,True,Southampton,no,True,61.9792,Adult (36-60),1,No
+0,3,Female,9.0,3,2,27.9,S,Third,child,False,Southampton,no,False,27.9,Child (0-12),6,No
+0,2,Male,31.0,1,1,26.25,S,Second,man,True,Southampton,no,False,26.25,Young adult (19-35),3,No
+0,3,Female,41.0,0,5,39.6875,S,Third,woman,False,Southampton,no,False,39.6875,Adult (36-60),6,No
+0,3,Male,25.0,1,0,16.1,S,Third,man,True,Southampton,no,False,16.1,Young adult (19-35),2,No
+0,3,Female,2.0,3,2,27.9,S,Third,child,False,Southampton,no,False,27.9,Child (0-12),6,No
+1,3,Male,25.0,0,0,56.4958,S,Third,man,True,Southampton,yes,True,56.4958,Young adult (19-35),1,Yes
+1,1,Male,48.0,1,0,74.776625,C,First,man,True,Cherbourg,yes,False,76.7292,Adult (36-60),2,Yes
+1,1,Male,56.0,0,0,35.5,C,First,man,True,Cherbourg,yes,True,35.5,Adult (36-60),1,Yes
+0,3,Male,25.0,0,0,7.55,S,Third,man,True,Southampton,no,True,7.55,Young adult (19-35),1,No
+1,3,Female,23.0,0,0,7.55,S,Third,woman,False,Southampton,yes,True,7.55,Young adult (19-35),1,Yes
+1,2,Female,18.0,0,1,23.0,S,Second,woman,False,Southampton,yes,False,23.0,Teen (13-18),2,Yes
+0,3,Male,21.0,0,0,8.4333,S,Third,man,True,Southampton,no,True,8.4333,Young adult (19-35),1,No
+1,3,Female,22.0,0,0,7.8292,Q,Third,woman,False,Queenstown,yes,True,7.8292,Young adult (19-35),1,Yes
+0,3,Female,18.0,0,0,6.75,Q,Third,woman,False,Queenstown,no,True,6.75,Teen (13-18),1,No
+0,2,Male,24.0,2,0,73.5,S,Second,man,True,Southampton,no,False,73.5,Young adult (19-35),3,No
+0,3,Female,32.0,1,1,15.5,Q,Third,woman,False,Queenstown,no,False,15.5,Young adult (19-35),3,No
+0,2,Male,23.0,0,0,13.0,S,Second,man,True,Southampton,no,True,13.0,Young adult (19-35),1,No
+0,1,Male,58.0,0,2,74.776625,C,First,man,True,Cherbourg,no,False,113.275,Adult (36-60),3,No
+1,1,Male,50.0,2,0,74.776625,S,First,man,True,Southampton,yes,False,133.65,Adult (36-60),3,Yes
+0,3,Male,40.0,0,0,7.225,C,Third,man,True,Cherbourg,no,True,7.225,Adult (36-60),1,No
+0,1,Male,47.0,0,0,25.5875,S,First,man,True,Southampton,no,True,25.5875,Adult (36-60),1,No
+0,3,Male,36.0,0,0,7.4958,S,Third,man,True,Southampton,no,True,7.4958,Adult (36-60),1,No
+1,3,Male,20.0,1,0,7.925,S,Third,man,True,Southampton,yes,False,7.925,Young adult (19-35),2,Yes
+0,2,Male,32.0,2,0,73.5,S,Second,man,True,Southampton,no,False,73.5,Young adult (19-35),3,No
+0,3,Male,25.0,0,0,7.775,S,Third,man,True,Southampton,no,True,7.775,Young adult (19-35),1,No
+0,3,Male,43.0,0,0,8.05,S,Third,man,True,Southampton,no,True,8.05,Adult (36-60),1,No
+1,1,Female,35.0,1,0,52.0,S,First,woman,False,Southampton,yes,False,52.0,Young adult (19-35),2,Yes
+1,2,Female,40.0,1,1,39.0,S,Second,woman,False,Southampton,yes,False,39.0,Adult (36-60),3,Yes
+0,1,Male,31.0,1,0,52.0,S,First,man,True,Southampton,no,False,52.0,Young adult (19-35),2,No
+0,2,Male,62.0,0,0,10.5,S,Second,man,True,Southampton,no,True,10.5,Senior (60+),1,No
+1,2,Male,31.0,0,0,13.0,S,Second,man,True,Southampton,yes,True,13.0,Young adult (19-35),1,Yes
+0,3,Male,18.0,0,0,7.775,S,Third,man,True,Southampton,no,True,7.775,Teen (13-18),1,No
+0,3,Male,24.5,0,0,8.05,S,Third,man,True,Southampton,no,True,8.05,Young adult (19-35),1,No
+1,3,Female,18.0,0,0,9.8417,S,Third,woman,False,Southampton,yes,True,9.8417,Teen (13-18),1,Yes
+0,3,Female,43.0,1,6,46.9,S,Third,woman,False,Southampton,no,False,46.9,Adult (36-60),8,No
+1,1,Male,36.0,0,1,74.776625,C,First,man,True,Cherbourg,yes,False,512.3292,Adult (36-60),2,Yes
+0,3,Female,22.0,0,0,8.1375,Q,Third,woman,False,Queenstown,no,True,8.1375,Young adult (19-35),1,No
+1,1,Male,27.0,0,0,74.776625,C,First,man,True,Cherbourg,yes,True,76.7292,Young adult (19-35),1,Yes
+0,3,Male,20.0,0,0,9.225,S,Third,man,True,Southampton,no,True,9.225,Young adult (19-35),1,No
+0,3,Male,14.0,5,2,46.9,S,Third,child,False,Southampton,no,False,46.9,Teen (13-18),8,No
+0,2,Male,60.0,1,1,39.0,S,Second,man,True,Southampton,no,False,39.0,Adult (36-60),3,No
+0,2,Male,25.0,1,2,41.5792,C,Second,man,True,Cherbourg,no,False,41.5792,Young adult (19-35),4,No
+0,3,Male,14.0,4,1,39.6875,S,Third,child,False,Southampton,no,False,39.6875,Teen (13-18),6,No
+0,3,Male,19.0,0,0,10.1708,S,Third,man,True,Southampton,no,True,10.1708,Young adult (19-35),1,No
+0,3,Male,18.0,0,0,7.7958,S,Third,man,True,Southampton,no,True,7.7958,Teen (13-18),1,No
+1,1,Female,15.0,0,1,74.776625,S,First,child,False,Southampton,yes,False,211.3375,Teen (13-18),2,Yes
+1,1,Male,31.0,1,0,57.0,S,First,man,True,Southampton,yes,False,57.0,Young adult (19-35),2,Yes
+1,3,Female,4.0,0,1,13.4167,C,Third,child,False,Cherbourg,yes,False,13.4167,Child (0-12),2,Yes
+0,3,Male,25.0,0,0,7.225,C,Third,man,True,Cherbourg,no,True,7.225,Young adult (19-35),1,No
+0,1,Male,60.0,0,0,26.55,S,First,man,True,Southampton,no,True,26.55,Adult (36-60),1,No
+0,2,Male,52.0,0,0,13.5,S,Second,man,True,Southampton,no,True,13.5,Adult (36-60),1,No
+1,3,Female,22.0,0,0,7.7333,Q,Third,woman,False,Queenstown,yes,True,7.7333,Young adult (19-35),1,Yes
+0,1,Male,49.0,1,1,74.776625,C,First,man,True,Cherbourg,no,False,110.8833,Adult (36-60),3,No
+0,3,Male,42.0,0,0,7.65,S,Third,man,True,Southampton,no,True,7.65,Adult (36-60),1,No
+1,1,Female,18.0,1,0,74.776625,C,First,woman,False,Cherbourg,yes,False,227.525,Teen (13-18),2,Yes
+1,1,Male,35.0,0,0,26.2875,S,First,man,True,Southampton,yes,True,26.2875,Young adult (19-35),1,Yes
+0,3,Female,18.0,0,1,14.4542,C,Third,woman,False,Cherbourg,no,False,14.4542,Teen (13-18),2,No
+0,3,Male,25.0,0,0,7.7417,Q,Third,man,True,Queenstown,no,True,7.7417,Young adult (19-35),1,No
+0,3,Male,26.0,1,0,7.8542,S,Third,man,True,Southampton,no,False,7.8542,Young adult (19-35),2,No
+0,2,Male,39.0,0,0,26.0,S,Second,man,True,Southampton,no,True,26.0,Adult (36-60),1,No
+1,2,Female,45.0,0,0,13.5,S,Second,woman,False,Southampton,yes,True,13.5,Adult (36-60),1,Yes
+1,1,Male,42.0,0,0,26.2875,S,First,man,True,Southampton,yes,True,26.2875,Adult (36-60),1,Yes
+1,1,Female,22.0,0,0,74.776625,S,First,woman,False,Southampton,yes,True,151.55,Young adult (19-35),1,Yes
+1,1,Female,24.0,0,0,49.5042,C,First,woman,False,Cherbourg,yes,True,49.5042,Young adult (19-35),1,Yes
+0,1,Male,40.0,0,0,26.55,S,First,man,True,Southampton,no,True,26.55,Adult (36-60),1,No
+1,1,Male,48.0,1,0,52.0,S,First,man,True,Southampton,yes,False,52.0,Adult (36-60),2,Yes
+0,3,Male,29.0,0,0,9.4833,S,Third,man,True,Southampton,no,True,9.4833,Young adult (19-35),1,No
+0,2,Male,52.0,0,0,13.0,S,Second,man,True,Southampton,no,True,13.0,Adult (36-60),1,No
+0,3,Male,19.0,0,0,7.65,S,Third,man,True,Southampton,no,True,7.65,Young adult (19-35),1,No
+1,1,Female,38.0,0,0,74.776625,C,First,woman,False,Cherbourg,yes,True,227.525,Adult (36-60),1,Yes
+1,2,Female,27.0,0,0,10.5,S,Second,woman,False,Southampton,yes,True,10.5,Young adult (19-35),1,Yes
+0,3,Male,25.0,0,0,15.5,Q,Third,man,True,Queenstown,no,True,15.5,Young adult (19-35),1,No
+0,3,Male,33.0,0,0,7.775,S,Third,man,True,Southampton,no,True,7.775,Young adult (19-35),1,No
+1,2,Female,6.0,0,1,33.0,S,Second,child,False,Southampton,yes,False,33.0,Child (0-12),2,Yes
+0,3,Male,17.0,1,0,7.0542,S,Third,man,True,Southampton,no,False,7.0542,Teen (13-18),2,No
+0,2,Male,34.0,0,0,13.0,S,Second,man,True,Southampton,no,True,13.0,Young adult (19-35),1,No
+0,2,Male,50.0,0,0,13.0,S,Second,man,True,Southampton,no,True,13.0,Adult (36-60),1,No
+1,1,Male,27.0,1,0,53.1,S,First,man,True,Southampton,yes,False,53.1,Young adult (19-35),2,Yes
+0,3,Male,20.0,0,0,8.6625,S,Third,man,True,Southampton,no,True,8.6625,Young adult (19-35),1,No
+1,2,Female,30.0,3,0,21.0,S,Second,woman,False,Southampton,yes,False,21.0,Young adult (19-35),4,Yes
+1,3,Female,22.0,0,0,7.7375,Q,Third,woman,False,Queenstown,yes,True,7.7375,Young adult (19-35),1,Yes
+0,2,Male,25.0,1,0,26.0,S,Second,man,True,Southampton,no,False,26.0,Young adult (19-35),2,No
+0,3,Female,25.0,1,0,7.925,S,Third,woman,False,Southampton,no,False,7.925,Young adult (19-35),2,No
+1,1,Female,29.0,0,0,74.776625,S,First,woman,False,Southampton,yes,True,211.3375,Young adult (19-35),1,Yes
+0,3,Male,11.0,0,0,18.7875,C,Third,child,False,Cherbourg,no,True,18.7875,Child (0-12),1,No
+0,3,Male,28.5,0,0,16.1,S,Third,man,True,Southampton,no,True,16.1,Young adult (19-35),1,No
+0,3,Female,48.0,1,3,34.375,S,Third,woman,False,Southampton,no,False,34.375,Adult (36-60),5,No
+1,1,Male,35.0,0,0,74.776625,C,First,man,True,Cherbourg,yes,True,512.3292,Young adult (19-35),1,Yes
+1,1,Male,40.0,0,0,30.0,S,First,man,True,Southampton,yes,True,30.0,Adult (36-60),1,Yes
+0,1,Male,36.0,1,0,74.776625,S,First,man,True,Southampton,no,False,78.85,Adult (36-60),2,No
+1,1,Female,21.0,2,2,74.776625,C,First,woman,False,Cherbourg,yes,False,262.375,Young adult (19-35),5,Yes
+0,3,Male,24.0,1,0,16.1,S,Third,man,True,Southampton,no,False,16.1,Young adult (19-35),2,No
+1,3,Male,31.0,0,0,7.925,S,Third,man,True,Southampton,yes,True,7.925,Young adult (19-35),1,Yes
+0,1,Male,62.0,1,1,71.0,S,First,man,True,Southampton,no,False,71.0,Senior (60+),3,No
+0,3,Male,16.0,1,1,20.25,S,Third,man,True,Southampton,no,False,20.25,Teen (13-18),3,No
+1,2,Female,30.0,0,0,13.0,S,Second,woman,False,Southampton,yes,True,13.0,Young adult (19-35),1,Yes
+0,1,Male,19.0,1,0,53.1,S,First,man,True,Southampton,no,False,53.1,Young adult (19-35),2,No
+0,3,Male,31.0,0,0,7.75,Q,Third,man,True,Queenstown,no,True,7.75,Young adult (19-35),1,No
+1,2,Female,4.0,1,1,23.0,S,Second,child,False,Southampton,yes,False,23.0,Child (0-12),3,Yes
+1,3,Male,6.0,0,1,12.475,S,Third,child,False,Southampton,yes,False,12.475,Child (0-12),2,Yes
+0,3,Male,33.0,0,0,9.5,S,Third,man,True,Southampton,no,True,9.5,Young adult (19-35),1,No
+0,3,Male,23.0,0,0,7.8958,S,Third,man,True,Southampton,no,True,7.8958,Young adult (19-35),1,No
+1,2,Female,48.0,1,2,65.0,S,Second,woman,False,Southampton,yes,False,65.0,Adult (36-60),4,Yes
+1,2,Male,0.67,1,1,14.5,S,Second,child,False,Southampton,yes,False,14.5,Child (0-12),3,Yes
+0,3,Male,28.0,0,0,7.7958,S,Third,man,True,Southampton,no,True,7.7958,Young adult (19-35),1,No
+1,1,Female,33.0,0,0,74.776625,S,First,woman,False,Southampton,yes,True,86.5,Young adult (19-35),1,Yes
+0,3,Male,41.0,0,0,7.125,S,Third,man,True,Southampton,no,True,7.125,Adult (36-60),1,No
+1,3,Male,20.0,0,0,7.2292,C,Third,man,True,Cherbourg,yes,True,7.2292,Young adult (19-35),1,Yes
+1,1,Female,36.0,1,2,74.776625,S,First,woman,False,Southampton,yes,False,120.0,Adult (36-60),4,Yes
+0,3,Male,16.0,0,0,7.775,S,Third,man,True,Southampton,no,True,7.775,Teen (13-18),1,No
+1,1,Female,51.0,1,0,74.776625,S,First,woman,False,Southampton,yes,False,77.9583,Adult (36-60),2,Yes
+0,1,Male,40.0,0,0,39.6,C,First,man,True,Cherbourg,no,True,39.6,Adult (36-60),1,No
+0,3,Female,30.5,0,0,7.75,Q,Third,woman,False,Queenstown,no,True,7.75,Young adult (19-35),1,No
+0,3,Male,25.0,1,0,24.15,Q,Third,man,True,Queenstown,no,False,24.15,Young adult (19-35),2,No
+0,3,Male,32.0,0,0,8.3625,S,Third,man,True,Southampton,no,True,8.3625,Young adult (19-35),1,No
+0,3,Male,24.0,0,0,9.5,S,Third,man,True,Southampton,no,True,9.5,Young adult (19-35),1,No
+0,3,Male,48.0,0,0,7.8542,S,Third,man,True,Southampton,no,True,7.8542,Adult (36-60),1,No
+0,2,Female,57.0,0,0,10.5,S,Second,woman,False,Southampton,no,True,10.5,Adult (36-60),1,No
+1,2,Female,54.0,1,3,23.0,S,Second,woman,False,Southampton,yes,False,23.0,Adult (36-60),5,Yes
+0,3,Male,18.0,0,0,7.75,S,Third,man,True,Southampton,no,True,7.75,Teen (13-18),1,No
+0,3,Male,25.0,0,0,7.75,Q,Third,man,True,Queenstown,no,True,7.75,Young adult (19-35),1,No
+1,3,Female,5.0,0,0,12.475,S,Third,child,False,Southampton,yes,True,12.475,Child (0-12),1,Yes
+0,3,Male,25.0,0,0,7.7375,Q,Third,man,True,Queenstown,no,True,7.7375,Young adult (19-35),1,No
+1,1,Female,43.0,0,1,74.776625,S,First,woman,False,Southampton,yes,False,211.3375,Adult (36-60),2,Yes
+1,3,Female,13.0,0,0,7.2292,C,Third,child,False,Cherbourg,yes,True,7.2292,Teen (13-18),1,Yes
+1,1,Female,17.0,1,0,57.0,S,First,woman,False,Southampton,yes,False,57.0,Teen (13-18),2,Yes
+0,1,Male,29.0,0,0,30.0,S,First,man,True,Southampton,no,True,30.0,Young adult (19-35),1,No
+0,3,Male,25.0,1,2,23.45,S,Third,man,True,Southampton,no,False,23.45,Young adult (19-35),4,No
+0,3,Male,25.0,0,0,7.05,S,Third,man,True,Southampton,no,True,7.05,Young adult (19-35),1,No
+0,3,Male,25.0,0,0,7.25,S,Third,man,True,Southampton,no,True,7.25,Young adult (19-35),1,No
+1,3,Female,18.0,0,0,7.4958,S,Third,woman,False,Southampton,yes,True,7.4958,Teen (13-18),1,Yes
+0,3,Male,8.0,4,1,29.125,Q,Third,child,False,Queenstown,no,False,29.125,Child (0-12),6,No
+1,3,Male,1.0,1,2,20.575,S,Third,child,False,Southampton,yes,False,20.575,Child (0-12),4,Yes
+0,1,Male,46.0,0,0,74.776625,C,First,man,True,Cherbourg,no,True,79.2,Adult (36-60),1,No
+0,2,Male,16.0,0,0,26.0,S,Second,man,True,Southampton,no,True,26.0,Teen (13-18),1,No
+0,1,Male,40.0,0,0,30.6958,C,First,man,True,Cherbourg,no,True,30.6958,Adult (36-60),1,No
+0,3,Male,25.0,0,0,7.8958,S,Third,man,True,Southampton,no,True,7.8958,Young adult (19-35),1,No
+0,2,Male,39.0,0,0,13.0,S,Second,man,True,Southampton,no,True,13.0,Adult (36-60),1,No
+1,1,Female,49.0,0,0,25.9292,S,First,woman,False,Southampton,yes,True,25.9292,Adult (36-60),1,Yes
+1,3,Female,31.0,0,0,8.6833,S,Third,woman,False,Southampton,yes,True,8.6833,Young adult (19-35),1,Yes
+0,3,Male,30.0,0,0,7.2292,C,Third,man,True,Cherbourg,no,True,7.2292,Young adult (19-35),1,No
+0,3,Female,30.0,1,1,24.15,S,Third,woman,False,Southampton,no,False,24.15,Young adult (19-35),3,No
+1,2,Female,31.0,1,1,26.25,S,Second,woman,False,Southampton,yes,False,26.25,Young adult (19-35),3,Yes
+1,1,Male,11.0,1,2,74.776625,S,First,child,False,Southampton,yes,False,120.0,Child (0-12),4,Yes
+1,3,Male,0.42,0,1,8.5167,C,Third,child,False,Cherbourg,yes,False,8.5167,Child (0-12),2,Yes
+1,3,Male,27.0,0,0,6.975,S,Third,man,True,Southampton,yes,True,6.975,Young adult (19-35),1,Yes
+0,3,Male,31.0,0,0,7.775,S,Third,man,True,Southampton,no,True,7.775,Young adult (19-35),1,No
+0,1,Male,39.0,0,0,61.9792,S,First,man,True,Southampton,no,True,61.9792,Adult (36-60),1,No
+0,3,Female,18.0,0,0,7.775,S,Third,woman,False,Southampton,no,True,7.775,Teen (13-18),1,No
+1,1,Female,33.0,1,0,53.1,S,First,woman,False,Southampton,yes,False,53.1,Young adult (19-35),2,Yes
+0,3,Male,26.0,0,0,7.8875,S,Third,man,True,Southampton,no,True,7.8875,Young adult (19-35),1,No
+0,3,Male,39.0,0,0,24.15,S,Third,man,True,Southampton,no,True,24.15,Adult (36-60),1,No
+0,2,Male,35.0,0,0,10.5,S,Second,man,True,Southampton,no,True,10.5,Young adult (19-35),1,No
+0,3,Female,6.0,4,2,31.275,S,Third,child,False,Southampton,no,False,31.275,Child (0-12),7,No
+0,3,Male,30.5,0,0,8.05,S,Third,man,True,Southampton,no,True,8.05,Young adult (19-35),1,No
+0,1,Male,40.0,0,0,61.9792,S,First,man,True,Southampton,no,True,61.9792,Adult (36-60),1,No
+0,3,Female,23.0,0,0,7.925,S,Third,woman,False,Southampton,no,True,7.925,Young adult (19-35),1,No
+0,2,Male,31.0,1,1,37.0042,C,Second,man,True,Cherbourg,no,False,37.0042,Young adult (19-35),3,No
+0,3,Male,43.0,0,0,6.45,S,Third,man,True,Southampton,no,True,6.45,Adult (36-60),1,No
+0,3,Male,10.0,3,2,27.9,S,Third,child,False,Southampton,no,False,27.9,Child (0-12),6,No
+1,1,Female,52.0,1,1,74.776625,S,First,woman,False,Southampton,yes,False,93.5,Adult (36-60),3,Yes
+1,3,Male,27.0,0,0,8.6625,S,Third,man,True,Southampton,yes,True,8.6625,Young adult (19-35),1,Yes
+0,1,Male,38.0,0,0,61.9792,S,First,man,True,Southampton,no,True,61.9792,Adult (36-60),1,No
+1,3,Female,27.0,0,1,12.475,S,Third,woman,False,Southampton,yes,False,12.475,Young adult (19-35),2,Yes
+0,3,Male,2.0,4,1,39.6875,S,Third,child,False,Southampton,no,False,39.6875,Child (0-12),6,No
+0,3,Male,25.0,0,0,6.95,Q,Third,man,True,Queenstown,no,True,6.95,Young adult (19-35),1,No
+0,3,Male,25.0,0,0,56.4958,S,Third,man,True,Southampton,no,True,56.4958,Young adult (19-35),1,No
+1,2,Male,1.0,0,2,37.0042,C,Second,child,False,Cherbourg,yes,False,37.0042,Child (0-12),3,Yes
+1,3,Male,25.0,0,0,7.75,Q,Third,man,True,Queenstown,yes,True,7.75,Young adult (19-35),1,Yes
+1,1,Female,62.0,0,0,74.776625,S,First,woman,False,Southampton,yes,True,80.0,Senior (60+),1,Yes
+1,3,Female,15.0,1,0,14.4542,C,Third,child,False,Cherbourg,yes,False,14.4542,Teen (13-18),2,Yes
+1,2,Male,0.83,1,1,18.75,S,Second,child,False,Southampton,yes,False,18.75,Child (0-12),3,Yes
+0,3,Male,23.0,0,0,7.8542,S,Third,man,True,Southampton,no,True,7.8542,Young adult (19-35),1,No
+0,3,Male,18.0,0,0,8.3,S,Third,man,True,Southampton,no,True,8.3,Teen (13-18),1,No
+1,1,Female,39.0,1,1,74.776625,C,First,woman,False,Cherbourg,yes,False,83.1583,Adult (36-60),3,Yes
+0,3,Male,21.0,0,0,8.6625,S,Third,man,True,Southampton,no,True,8.6625,Young adult (19-35),1,No
+1,1,Male,40.0,0,0,29.7,C,First,man,True,Cherbourg,yes,True,29.7,Adult (36-60),1,Yes
+0,3,Male,20.0,0,0,7.925,S,Third,man,True,Southampton,no,True,7.925,Young adult (19-35),1,No
+0,2,Male,16.0,0,0,10.5,S,Second,man,True,Southampton,no,True,10.5,Teen (13-18),1,No
+1,1,Female,30.0,0,0,31.0,C,First,woman,False,Cherbourg,yes,True,31.0,Young adult (19-35),1,Yes
+0,3,Male,34.5,0,0,6.4375,C,Third,man,True,Cherbourg,no,True,6.4375,Young adult (19-35),1,No
+0,3,Male,42.0,0,0,7.55,S,Third,man,True,Southampton,no,True,7.55,Adult (36-60),1,No
+0,3,Male,35.0,0,0,7.8958,C,Third,man,True,Cherbourg,no,True,7.8958,Young adult (19-35),1,No
+0,2,Male,28.0,0,1,33.0,S,Second,man,True,Southampton,no,False,33.0,Young adult (19-35),2,No
+1,1,Female,35.0,1,0,74.776625,C,First,woman,False,Cherbourg,yes,False,89.1042,Young adult (19-35),2,Yes
+0,3,Male,4.0,4,2,31.275,S,Third,child,False,Southampton,no,False,31.275,Child (0-12),7,No
+0,3,Male,62.0,0,0,7.775,S,Third,man,True,Southampton,no,True,7.775,Senior (60+),1,No
+0,3,Female,9.0,1,1,15.2458,C,Third,child,False,Cherbourg,no,False,15.2458,Child (0-12),3,No
+1,1,Female,16.0,0,1,39.4,S,First,woman,False,Southampton,yes,False,39.4,Teen (13-18),2,Yes
+0,2,Female,44.0,1,0,26.0,S,Second,woman,False,Southampton,no,False,26.0,Adult (36-60),2,No
+1,3,Female,18.0,0,1,9.35,S,Third,woman,False,Southampton,yes,False,9.35,Teen (13-18),2,Yes
+1,1,Female,45.0,1,1,74.776625,S,First,woman,False,Southampton,yes,False,164.8667,Adult (36-60),3,Yes
+1,1,Male,51.0,0,0,26.55,S,First,man,True,Southampton,yes,True,26.55,Adult (36-60),1,Yes
+1,3,Female,24.0,0,3,19.2583,C,Third,woman,False,Cherbourg,yes,False,19.2583,Young adult (19-35),4,Yes
+0,3,Male,41.0,2,0,14.1083,S,Third,man,True,Southampton,no,False,14.1083,Adult (36-60),3,No
+0,2,Male,21.0,1,0,11.5,S,Second,man,True,Southampton,no,False,11.5,Young adult (19-35),2,No
+1,1,Female,48.0,0,0,25.9292,S,First,woman,False,Southampton,yes,True,25.9292,Adult (36-60),1,Yes
+0,2,Male,24.0,0,0,13.0,S,Second,man,True,Southampton,no,True,13.0,Young adult (19-35),1,No
+1,2,Female,42.0,0,0,13.0,S,Second,woman,False,Southampton,yes,True,13.0,Adult (36-60),1,Yes
+1,2,Female,27.0,1,0,13.8583,C,Second,woman,False,Cherbourg,yes,False,13.8583,Young adult (19-35),2,Yes
+0,1,Male,31.0,0,0,50.4958,S,First,man,True,Southampton,no,True,50.4958,Young adult (19-35),1,No
+0,3,Male,25.0,0,0,9.5,S,Third,man,True,Southampton,no,True,9.5,Young adult (19-35),1,No
+1,3,Male,4.0,1,1,11.1333,S,Third,child,False,Southampton,yes,False,11.1333,Child (0-12),3,Yes
+1,1,Female,47.0,1,1,52.5542,S,First,woman,False,Southampton,yes,False,52.5542,Adult (36-60),3,Yes
+0,1,Male,33.0,0,0,5.0,S,First,man,True,Southampton,no,True,5.0,Young adult (19-35),1,No
+0,3,Male,47.0,0,0,9.0,S,Third,man,True,Southampton,no,True,9.0,Adult (36-60),1,No
+1,2,Female,28.0,1,0,24.0,C,Second,woman,False,Cherbourg,yes,False,24.0,Young adult (19-35),2,Yes
+1,3,Female,15.0,0,0,7.225,C,Third,child,False,Cherbourg,yes,True,7.225,Teen (13-18),1,Yes
+0,3,Male,20.0,0,0,9.8458,S,Third,man,True,Southampton,no,True,9.8458,Young adult (19-35),1,No
+1,1,Female,56.0,0,1,74.776625,C,First,woman,False,Cherbourg,yes,False,83.1583,Adult (36-60),2,Yes
+1,2,Female,25.0,0,1,26.0,S,Second,woman,False,Southampton,yes,False,26.0,Young adult (19-35),2,Yes
+0,3,Male,33.0,0,0,7.8958,S,Third,man,True,Southampton,no,True,7.8958,Young adult (19-35),1,No
+0,3,Female,22.0,0,0,10.5167,S,Third,woman,False,Southampton,no,True,10.5167,Young adult (19-35),1,No
+0,2,Male,28.0,0,0,10.5,S,Second,man,True,Southampton,no,True,10.5,Young adult (19-35),1,No
+0,3,Female,39.0,0,5,29.125,Q,Third,woman,False,Queenstown,no,False,29.125,Adult (36-60),6,No
+1,1,Female,19.0,0,0,30.0,S,First,woman,False,Southampton,yes,True,30.0,Young adult (19-35),1,Yes
+0,3,Female,22.0,1,2,23.45,S,Third,woman,False,Southampton,no,False,23.45,Young adult (19-35),4,No
+1,1,Male,26.0,0,0,30.0,C,First,man,True,Cherbourg,yes,True,30.0,Young adult (19-35),1,Yes
+0,3,Male,32.0,0,0,7.75,Q,Third,man,True,Queenstown,no,True,7.75,Young adult (19-35),1,No
